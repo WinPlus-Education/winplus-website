@@ -87,7 +87,7 @@ regions:
   name: Singapore
   facts:
   - label: How to apply
-    text: Directly to each university, including NUS, NTU and SMU, through separate applications.
+    text: Directly to each university, including the National University of Singapore, Nanyang Technological University and Singapore Management University, through separate applications.
   - label: What decides admission
     text: Academic results, with requirements set by curriculum. For US-curriculum students, this usually means AP exams, SAT or ACT scores, or both.
   - label: Interviews and tests
@@ -117,9 +117,9 @@ challenges:
   text: Program selection, essays and CVs tailored to each program, and interview preparation for one-year master's degrees in Hong Kong and Singapore and coursework or research degrees in Australia, including research proposals and supervisor outreach.
 outcomes_text: 'Recent offers earned by WinPlus students include:'
 outcomes:
-- name: The University of Hong Kong (HKU)
+- name: The University of Hong Kong
   logo: /images/uploads/universities/hku.png
-- name: Hong Kong University of Science and Technology (HKUST)
+- name: Hong Kong University of Science and Technology
   logo: /images/uploads/universities/hkust.png
-- name: Nanyang Technological University (NTU Singapore)
+- name: Nanyang Technological University
   logo: /images/uploads/universities/ntu.png

@@ -117,12 +117,12 @@ challenges:
   text: 为香港与新加坡一年制硕士、澳洲授课型与研究型学位选定项目，针对每个项目打磨文书与简历，并进行面试辅导；研究型学位还包括研究计划与导师联络。
 outcomes_text: WinPlus 学生近年获得的录取包括：
 outcomes:
-- name: The University of Hong Kong (HKU)
+- name: The University of Hong Kong
   label: 香港大学
   logo: /images/uploads/universities/hku.png
-- name: Hong Kong University of Science and Technology (HKUST)
+- name: Hong Kong University of Science and Technology
   label: 香港科技大学
   logo: /images/uploads/universities/hkust.png
-- name: Nanyang Technological University (NTU Singapore)
+- name: Nanyang Technological University
   label: 南洋理工大学
   logo: /images/uploads/universities/ntu.png

@@ -36,7 +36,7 @@ curriculum:
   text: Sandboxing, allowlists, file restrictions, timeouts and key handling.
 - phase: Week 6
   title: Evaluate & present
-  text: Run evaluation tasks, analyse execution traces, fix a weakness and present the result.
+  text: Run evaluation tasks, analyze execution traces, fix a weakness and present the result.
 eligibility:
 - Grades 9–12
 - Beginner-to-intermediate programming experience (Python recommended)

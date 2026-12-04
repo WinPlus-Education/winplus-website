@@ -36,7 +36,7 @@ deliverables:
   text: Where appropriate, guidance on submitting work to journals, conferences or competitions.
 programs_eyebrow: Programs
 programs_title: Explore our programs
-programs_intro: Filter by field or by type. Research programs centre on an original question; internships centre on building a real product or solving an industry problem.
+programs_intro: Filter by field or by type. Research programs center on an original question; internships center on building a real product or solving an industry problem.
 industries:
 - id: ai-technology
   title: AI & Technology

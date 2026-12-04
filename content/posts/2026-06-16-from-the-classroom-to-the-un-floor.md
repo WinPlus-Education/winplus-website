@@ -94,7 +94,7 @@ The moment had a big impact on the student. Traditional goodwill often casts peo
 
 Speaking in a formal UN session requires accreditation review, document submission and a place on the speakers' list. The student started at number 153. At the usual pace, his turn would most likely never come.
 
-Cathy went to the session's organizer, introduced him and explained that he had come from China hoping for the chance to speak. He didn't give up either: he waited in the room with his statement in hand. As some speakers ahead of him cancelled or didn't appear, his place moved up, until his two minutes finally arrived.
+Cathy went to the session's organizer, introduced him and explained that he had come from China hoping for the chance to speak. He didn't give up either: he waited in the room with his statement in hand. As some speakers ahead of him canceled or didn't appear, his place moved up, until his two minutes finally arrived.
 
 Before he spoke, he was visibly nervous, his face flushed red. Vania Shi, who traveled with him, encouraged him: "One day you're going to be a world-class doctor speaking in UN halls. You can do this little speech today."
 

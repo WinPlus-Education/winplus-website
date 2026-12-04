@@ -22,7 +22,7 @@ The Website is intended for parents, guardians, schools, and students. A user un
 
 ### 3.1 Orders
 
-Submitting an order through the Website constitutes an offer to purchase. A binding contract is formed when WinPlus issues written enrollment confirmation. WinPlus may decline or cancel an order, including for ineligibility, capacity limits, pricing errors, or suspected fraud, and will refund in full any amount paid for a cancelled order.
+Submitting an order through the Website constitutes an offer to purchase. A binding contract is formed when WinPlus issues written enrollment confirmation. WinPlus may decline or cancel an order, including for ineligibility, capacity limits, pricing errors, or suspected fraud, and will refund in full any amount paid for a canceled order.
 
 ### 3.2 Prices, Currency, and Taxes
 

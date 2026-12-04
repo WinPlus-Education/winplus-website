@@ -32,7 +32,7 @@ curriculum:
   text: Hardware assembly and device software.
 - phase: Weeks 5–6
   title: Connect to the cloud
-  text: Send device data to cloud services and analyse it.
+  text: Send device data to cloud services and analyze it.
 - phase: Weeks 7–8
   title: Add intelligence & demo
   text: An AI feature such as prediction or anomaly detection, then a final showcase.

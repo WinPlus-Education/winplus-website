@@ -7,14 +7,17 @@ type: Global Conference
 category: conference
 location: Antalya, Türkiye
 city: Antalya, Türkiye
-image: /images/uploads/photos/cop31-antalya.webp
-image_alt: COP31 sign and flags at the conference venue entrance in Antalya
-summary: A WinPlus delegation led by Harvard-alumni mentors spent the first five days of the 2026 UN Climate Change Conference in Antalya, among world leaders, innovators and young changemakers.
+image: /images/uploads/photos/cop31-delegation.webp
+image_alt: The WinPlus delegation with its mentors in front of the COP31 sign in Antalya
+summary: A WinPlus delegation led by Harvard-alumni mentors spent the first five days of the 2026 UN Climate Change Conference in Antalya, among world leaders, innovators and young changemakers, and several students presented their own climate research and projects.
 statement: Five days at the world's climate table, with ideas of their own to bring.
 details: 'COP31, the 2026 UN Climate Change Conference, met in Antalya, Türkiye, from November 9 to 22, 2026, bringing heads of state, negotiators, scientists and business leaders together to turn the Paris Agreement into action.
 
 
   Led by Harvard-alumni mentors, the WinPlus delegation joined the conference from November 9 to 13. Students arrived prepared: they had learned how the UN climate process works, chosen the issues they cared about most and brought a question of their own into the room.
+
+
+  Several students took the floor. Speaking in English, they shared their own climate research, from climate anxiety among adolescents to an instrument that turns live climate data into sound, and introduced their projects at pavilion events. Their work was compiled into *Youth Driving a Green Future: COP31 Climate Action Casebook*, part of the delegation''s Youth Driving a Green Future climate action program.
 
 
   COP31 built on our [COP28 delegation in Dubai](cop28-dubai.html), where WinPlus students presented climate research at the China Pavilion and were featured on national television.
@@ -31,6 +34,10 @@ facts:
 facts_source: Conference dates as published by UN Climate Change (UNFCCC).
 highlights_title: What we did
 highlights:
+- title: Students at the podium
+  text: Students presented their own climate research in English and introduced their projects at pavilion events.
+- title: A casebook of student climate action
+  text: The students' projects were compiled into Youth Driving a Green Future, a COP31 climate action casebook.
 - title: The opening of COP31
   text: The delegation was in Antalya as world leaders opened the 2026 UN Climate Change Conference.
 - title: Sustainable Innovation Forum
@@ -53,7 +60,37 @@ arc:
 - label: Nov 13
   title: Finance & Trade
   text: Climate finance and carbon markets, followed by the delegation's closing debrief.
-gallery: []
+gallery:
+- image: /images/uploads/photos/cop31-podium.webp
+  caption: Presenting climate research in English at COP31
+- image: /images/uploads/photos/cop31-speech.webp
+  caption: Sharing research from the podium
+- image: /images/uploads/photos/cop31-climate-anxiety.webp
+  caption: Presenting research on climate anxiety among adolescents
+- image: /images/uploads/photos/cop31-climate-noise.webp
+  caption: Presenting the Climate Noise Generator, which turns live climate data into sound
+- image: /images/uploads/photos/cop31-fellow-speakers.webp
+  caption: With fellow speakers after the session
+- image: /images/uploads/photos/cop31-pavilion-talk.webp
+  caption: Introducing a student project at a pavilion event
+- image: /images/uploads/photos/cop31-chopsticks.webp
+  caption: Presenting a design project on personal chopsticks
+- image: /images/uploads/photos/cop31-casebook.webp
+  caption: Launching the casebook that compiles the students' climate projects
+- image: /images/uploads/photos/cop31-banner.webp
+  caption: 'Youth Driving a Green Future: the delegation at the COP31 venue'
+- image: /images/uploads/photos/cop31-plenary-hall.webp
+  caption: In the main plenary hall
+- image: /images/uploads/photos/cop31-delegate-conversation.webp
+  caption: In conversation with a conference delegate
+- image: /images/uploads/photos/cop31-china-pavilion-exhibit.webp
+  caption: Exploring the China Pavilion exhibition
+- image: /images/uploads/photos/cop31-china-pavilion.webp
+  caption: At the China Pavilion
+- image: /images/uploads/photos/cop31-between-sessions.webp
+  caption: Between sessions at the conference venue
+- image: /images/uploads/photos/cop31-hadrians-gate.webp
+  caption: Hadrian's Gate in Antalya's old town
 testimonials: []
 seo_title: WinPlus Delegation at COP31, Antalya 2026 | WinPlus
 meta_description: A WinPlus student delegation joined COP31, the 2026 UN Climate Change Conference in Antalya, Türkiye, on November 9–13, 2026, led by Harvard-alumni mentors.

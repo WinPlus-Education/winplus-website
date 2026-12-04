@@ -7,14 +7,17 @@ type: 国际会议
 category: conference
 location: 土耳其 安塔利亚
 city: 土耳其 安塔利亚
-image: /images/uploads/photos/cop31-antalya.webp
-image_alt: COP31 安塔利亚会场入口的标识与旗帜
-summary: 由哈佛校友导师带队，WinPlus 代表团在 2026 年联合国气候变化大会的前五天，与世界领袖、创新者和青年行动者同场交流。
+image: /images/uploads/photos/cop31-delegation.webp
+image_alt: WinPlus 代表团与导师在安塔利亚 COP31 标识前合影
+summary: 由哈佛校友导师带队，WinPlus 代表团在 2026 年联合国气候变化大会的前五天，与世界领袖、创新者和青年行动者同场交流，多名学生分享了自己的气候研究与项目。
 statement: 在世界气候议事桌旁的五天，带着自己的思考出发。
 details: 'COP31（2026 年联合国气候变化大会）于 2026 年 11 月 9 日至 22 日在土耳其安塔利亚举行，汇聚各国元首、谈判代表、科学家与企业领袖，推动《巴黎协定》从承诺走向行动。
 
 
   WinPlus 代表团由哈佛校友导师带队，于 11 月 9 日至 13 日参会。出发前，学生系统了解了联合国气候进程，选定自己最关注的议题，带着自己的问题走进会场。
+
+
+  多名学生登台发言。他们用英文分享自己的气候研究，从青少年气候焦虑到把实时气候数据转化为声音的作品，并在展馆活动中介绍各自的项目。学生们的项目还汇编成了《青年驱动绿色未来：COP31 气候行动案例集》，这也是代表团“青年驱动绿色未来：气候行动共创计划”的成果。
 
 
   COP31 延续了我们的 [COP28 迪拜代表团](cop28-dubai.html)：当时 WinPlus 学生在中国馆展示气候研究，并登上央视报道。
@@ -31,6 +34,10 @@ facts:
 facts_source: 大会日期来源：联合国气候变化框架公约（UNFCCC）。
 highlights_title: 我们做了什么
 highlights:
+- title: 学生登台发言
+  text: 学生用英文分享自己的气候研究，并在展馆活动中介绍各自的项目。
+- title: 学生气候行动案例集
+  text: 学生们的项目汇编成《青年驱动绿色未来：COP31 气候行动案例集》。
 - title: COP31 开幕
   text: 代表团亲临安塔利亚，见证世界领袖开启 2026 年联合国气候变化大会。
 - title: 可持续创新论坛
@@ -53,7 +60,37 @@ arc:
 - label: 11月13日
   title: 气候融资与贸易
   text: 气候融资与碳市场，随后是代表团的总结复盘。
-gallery: []
+gallery:
+- image: /images/uploads/photos/cop31-podium.webp
+  caption: 用英文在 COP31 分享自己的气候研究
+- image: /images/uploads/photos/cop31-speech.webp
+  caption: 站上讲台分享研究成果
+- image: /images/uploads/photos/cop31-climate-anxiety.webp
+  caption: 分享关于青少年气候焦虑的研究
+- image: /images/uploads/photos/cop31-climate-noise.webp
+  caption: 介绍“气候噪音生成器”：把实时气候数据转化为声音
+- image: /images/uploads/photos/cop31-fellow-speakers.webp
+  caption: 会后与其他发言嘉宾合影
+- image: /images/uploads/photos/cop31-pavilion-talk.webp
+  caption: 在展馆活动中介绍学生项目
+- image: /images/uploads/photos/cop31-chopsticks.webp
+  caption: 介绍关于个人筷子的设计项目
+- image: /images/uploads/photos/cop31-casebook.webp
+  caption: 发布汇编学生气候项目的案例集
+- image: /images/uploads/photos/cop31-banner.webp
+  caption: “青年驱动绿色未来”：代表团在 COP31 会场
+- image: /images/uploads/photos/cop31-plenary-hall.webp
+  caption: 在大会主全会厅
+- image: /images/uploads/photos/cop31-delegate-conversation.webp
+  caption: 与参会代表交流
+- image: /images/uploads/photos/cop31-china-pavilion-exhibit.webp
+  caption: 参观中国角展览
+- image: /images/uploads/photos/cop31-china-pavilion.webp
+  caption: 在中国角
+- image: /images/uploads/photos/cop31-between-sessions.webp
+  caption: 会议间隙
+- image: /images/uploads/photos/cop31-hadrians-gate.webp
+  caption: 安塔利亚老城的哈德良门
 testimonials: []
 seo_title: WinPlus 代表团参加安塔利亚 COP31 | WinPlus 欧歌学院
 meta_description: WinPlus 学生代表团由哈佛校友导师带队，于 2026 年 11 月 9–13 日参加在土耳其安塔利亚举行的联合国气候变化大会 COP31。

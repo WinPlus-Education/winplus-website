@@ -118,13 +118,13 @@ offer_tiers:
     logo: /images/uploads/logos/cornell.png
     note: ''
   - name: 范德堡大学
-    logo: ''
+    logo: /images/uploads/universities/vanderbilt.png
     note: ''
   - name: 布朗大学
     logo: /images/uploads/universities/brown.png
     note: ''
   - name: 莱斯大学
-    logo: ''
+    logo: /images/uploads/universities/rice.png
     note: ''
   - name: 圣路易斯华盛顿大学
     logo: /images/uploads/universities/washu.png
@@ -139,10 +139,10 @@ offer_tiers:
     logo: /images/uploads/universities/notre-dame.png
     note: ''
   - name: 埃默里大学
-    logo: ''
+    logo: /images/uploads/universities/emory.png
     note: ''
   - name: 乔治城大学
-    logo: ''
+    logo: /images/uploads/universities/georgetown.png
     note: ''
   - name: 密歇根大学安娜堡分校
     logo: /images/uploads/universities/michigan.png
@@ -196,7 +196,7 @@ offer_tiers:
     logo: /images/uploads/universities/wisconsin.png
     note: ''
   - name: 维克森林大学
-    logo: ''
+    logo: /images/uploads/universities/wake-forest.png
     note: ''
   - name: 东北大学
     logo: /images/uploads/universities/northeastern.png

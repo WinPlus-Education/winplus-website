@@ -118,13 +118,13 @@ offer_tiers:
     logo: /images/uploads/logos/cornell.png
     note: ''
   - name: Vanderbilt University
-    logo: ''
+    logo: /images/uploads/universities/vanderbilt.png
     note: ''
   - name: Brown University
     logo: /images/uploads/universities/brown.png
     note: ''
   - name: Rice University
-    logo: ''
+    logo: /images/uploads/universities/rice.png
     note: ''
   - name: Washington University in St. Louis
     logo: /images/uploads/universities/washu.png
@@ -139,10 +139,10 @@ offer_tiers:
     logo: /images/uploads/universities/notre-dame.png
     note: ''
   - name: Emory University
-    logo: ''
+    logo: /images/uploads/universities/emory.png
     note: ''
   - name: Georgetown University
-    logo: ''
+    logo: /images/uploads/universities/georgetown.png
     note: ''
   - name: University of Michigan
     logo: /images/uploads/universities/michigan.png
@@ -196,7 +196,7 @@ offer_tiers:
     logo: /images/uploads/universities/wisconsin.png
     note: ''
   - name: Wake Forest University
-    logo: ''
+    logo: /images/uploads/universities/wake-forest.png
     note: ''
   - name: Northeastern University
     logo: /images/uploads/universities/northeastern.png

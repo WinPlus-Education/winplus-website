@@ -2,13 +2,12 @@
 title: Website Disclaimer
 seo_title: Website Disclaimer | WinPlus
 meta_description: Important information about WinPlus website content, results, testimonials and references to institutions.
-draft: 'Draft under legal review: final text to follow'
-effective: '[insert date]'
-updated_label: '[insert date]'
-updated: '2026-11-04'
+effective: 'December 4, 2026'
+updated_label: ''
+updated: '2026-12-04'
 ---
 
-This Website Disclaimer applies to the website at [insert website URL] (the “Website”) operated by WinPlus Education and Technology Inc. (“WinPlus”). It forms part of, and should be read together with, our Website Terms of Use.
+This Website Disclaimer applies to the website at https://www.winplus.org (the “Website”) operated by WinPlus Education and Technology Inc. (“WinPlus”). It forms part of, and should be read together with, our Website Terms of Use.
 
 ## 1. General Information Only
 
@@ -24,7 +23,7 @@ Admission, scholarship, and placement decisions are made solely by the relevant 
 
 ## 4. Results, Testimonials, and Case Studies
 
-Testimonials, case studies, and admissions results on the Website are not necessarily representative of the results that other students will achieve. A testimonial, case study, or reported result does not indicate or guarantee that any other student will achieve a similar outcome. Admissions results are reported for [insert program(s)] students who completed services with WinPlus between [insert dates], based on outcomes reported by those students or families.
+Testimonials, case studies, and admissions results on the Website are not necessarily representative of the results that other students will achieve. A testimonial, case study, or reported result does not indicate or guarantee that any other student will achieve a similar outcome. Admissions results on the Website are based on outcomes reported by WinPlus students or their families.
 
 ## 5. No Affiliation with Institutions
 

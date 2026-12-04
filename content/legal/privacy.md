@@ -2,17 +2,16 @@
 title: Privacy Policy
 seo_title: Privacy Policy | WinPlus
 meta_description: How WinPlus Education and Technology Inc. collects, uses, shares and protects personal information, and your choices and rights.
-draft: 'Draft under legal review: final text to follow'
-effective: '[insert date]'
-updated_label: '[insert date]'
-updated: '2026-11-04'
+effective: 'December 4, 2026'
+updated_label: ''
+updated: '2026-12-04'
 ---
 
-WinPlus Education and Technology Inc. (“WinPlus,” “we,” “us,” or “our”) respects the privacy of the students, parents, guardians, schools, and other visitors who use our website at [insert website URL] (the “Website”) and our educational programs and services (together with the Website, the “Services”). This Privacy Policy explains what personal information we collect, how we use and share it, how long we keep it, and the choices and rights available to you. Disclosures for specific countries and regions appear in Section 12.
+WinPlus Education and Technology Inc. (“WinPlus,” “we,” “us,” or “our”) respects the privacy of the students, parents, guardians, schools, and other visitors who use our website at https://www.winplus.org (the “Website”) and our educational programs and services (together with the Website, the “Services”). This Privacy Policy explains what personal information we collect, how we use and share it, how long we keep it, and the choices and rights available to you. Disclosures for specific countries and regions appear in Section 12.
 
 ## 1. Who We Are
 
-WinPlus is a New York-based education company. WinPlus is responsible for the personal information processed under this Privacy Policy and acts as its “controller” or “personal information handler” under applicable law. WinPlus has appointed a Privacy Officer who is responsible for overseeing compliance with this Privacy Policy and serves as WinPlus’ data protection officer for all jurisdictions in which WinPlus operates. Contact details appear in Section 14.
+WinPlus is a US-based education company. WinPlus is responsible for the personal information processed under this Privacy Policy and acts as its “controller” or “personal information handler” under applicable law. WinPlus has appointed a Privacy Officer who is responsible for overseeing compliance with this Privacy Policy and serves as WinPlus’ data protection officer for all jurisdictions in which WinPlus operates. Contact details appear in Section 14.
 
 This Privacy Policy does not apply to third-party websites, platforms, or services linked from the Website, which are governed by their own privacy policies.
 
@@ -29,7 +28,7 @@ This Privacy Policy does not apply to third-party websites, platforms, or servic
 
 ### 2.2 Information Collected Automatically
 
-When you visit the Website, our hosting provider and analytics tools automatically collect technical information, including IP address, browser type, device type, operating system, referring URL, pages viewed, and the date and time of access. See Section 6 and our Cookie Policy.
+When you visit the Website, our hosting provider automatically collects technical information, including IP address, browser type, device type, operating system, referring URL, pages requested, and the date and time of access, to deliver and secure the Website. See Section 6.
 
 ### 2.3 Information from Third Parties
 
@@ -49,7 +48,7 @@ We use personal information to:
 - deliver, administer, and improve our programs and Services;
 - send newsletters, white papers, and marketing communications where you have consented or as otherwise permitted by law;
 - communicate with schools and partners about collaboration;
-- operate, secure, and analyze the performance of the Website;
+- operate and secure the Website;
 - comply with legal, tax, accounting, and child-safeguarding obligations; and
 - establish, exercise, or defend legal claims.
 
@@ -59,7 +58,7 @@ Where applicable law requires a legal basis for processing (including the EU and
 
 
 - **Contract:**  to provide Services that you or your child have enrolled in and to process payments.
-- **Consent:**  for marketing communications, non-essential cookies, processing of children’s personal information where consent is required, and any processing for which applicable law requires separate consent. You may withdraw consent at any time; withdrawal does not affect processing carried out before withdrawal.
+- **Consent:**  for marketing communications, processing of children’s personal information where consent is required, and any processing for which applicable law requires separate consent. You may withdraw consent at any time; withdrawal does not affect processing carried out before withdrawal.
 - **Legitimate interests:**  to respond to inquiries, communicate with schools and partners, and secure and improve the Website, where those interests are not overridden by your rights.
 - **Legal obligation:**  to comply with tax, accounting, safeguarding, and other legal requirements.
 
@@ -68,17 +67,17 @@ Where applicable law requires a legal basis for processing (including the EU and
 We share personal information only as follows:
 
 
-- **Service providers:**  website hosting (Netlify, Inc.), payment processing ([insert payment processor]), email and newsletter delivery ([insert email provider]), website analytics ([insert analytics provider]), and the video conferencing and learning platforms used to deliver our programs. Service providers may use personal information only to provide services to WinPlus and are bound by confidentiality and data-protection obligations.
+- **Service providers:**  website hosting (Netlify, Inc.), payment processing, email and newsletter delivery, and the video conferencing and learning platforms used to deliver our programs. Service providers may use personal information only to provide services to WinPlus and are bound by confidentiality and data-protection obligations.
 - **Program partners:**  schools, host institutions, and program partners, solely as necessary to deliver a program in which a student is enrolled.
 - **Legal and safety:**  where required by law, court order, or government authority, or where necessary to protect the safety of a student or another person, including mandatory reporting obligations.
 - **Business transfers:**  in connection with a merger, acquisition, or sale of assets, subject to equivalent privacy protections and notice where required by law.
 - **With consent:**  in any other circumstance with your consent.
 
-## 6. Cookies, Analytics, and Embedded Content
+## 6. Cookies and Third-Party Content
 
-The Website uses strictly necessary cookies required for security and checkout functions and, with your consent, analytics tools that help us understand how visitors use the Website. Non-essential cookies are disabled by default.
+The Website does not use cookies or similar technologies to track visitors, and does not use analytics or advertising tools.
 
-Embedded content from third parties (such as videos or payment forms) may set cookies or collect information under those parties’ own privacy policies. For details, see our Cookie Policy at [insert link].
+To display the Website, your browser loads fonts and icons from third-party content delivery networks (Google Fonts and cdnjs), and some pages display images hosted by third parties. These providers receive your IP address and basic browser information when the content loads, and process it under their own privacy policies. Links to third-party websites and platforms, such as social media, are governed by those parties’ own privacy policies.
 
 Because no common industry standard exists for “Do Not Track” browser signals, the Website does not respond to them.
 
@@ -112,8 +111,7 @@ We retain personal information only as long as necessary for the purposes descri
 | Records relating to child-safeguarding incidents | As required by law and our Incident Reporting and Response Policy |
 | Class recordings | As set out in our Online Class Recording and Content Usage Policy (no longer than 90 days) |
 | Newsletter subscriptions | Until you unsubscribe; only your email address is then retained, on a suppression list, to honor the opt-out |
-| Website analytics data | No longer than [14] months |
-| Hosting server logs | As set by our hosting provider, not to exceed [30] days [confirm with Netlify] |
+| Hosting server logs | As set by our hosting provider |
 
 
 Personal information of children is retained only as long as reasonably necessary to provide the relevant program and meet legal obligations, and is never retained indefinitely. At the end of the applicable period, personal information is securely deleted or de-identified in accordance with our Document Retention and Destruction Policy.
@@ -144,11 +142,11 @@ WinPlus processes personal information in accordance with the Personal Informati
 
 ### 12.2 European Economic Area, United Kingdom, and Switzerland
 
-WinPlus is the controller of your personal information. [WinPlus’ representative in the EU is [insert name and address]; WinPlus’ representative in the UK is [insert name and address].] You may lodge a complaint with the supervisory authority in your country of residence, work, or the place of an alleged infringement.
+WinPlus is the controller of your personal information. You may lodge a complaint with the supervisory authority in your country of residence, work, or the place of an alleged infringement.
 
 ### 12.3 Mainland China (PRC)
 
-WinPlus processes personal information of individuals in mainland China in accordance with the Personal Information Protection Law. WinPlus’ designated representative in mainland China is [insert name and contact details]. WinPlus obtains your separate consent before (a) processing sensitive personal information, including personal information of children under 14, which requires the separate consent of a parent or guardian; (b) providing personal information to another personal information handler; and (c) processing personal information outside mainland China. The name, contact details, purposes, method of processing, and categories of personal information of each overseas recipient are listed at [insert link], and you may exercise your rights against those recipients by contacting WinPlus. In addition to the rights in Section 11, you may request an explanation of our processing rules, and the next of kin of a deceased individual may exercise certain rights over that individual’s personal information.
+WinPlus processes personal information of individuals in mainland China in accordance with the Personal Information Protection Law. WinPlus obtains your separate consent before (a) processing sensitive personal information, including personal information of children under 14, which requires the separate consent of a parent or guardian; (b) providing personal information to another personal information handler; and (c) processing personal information outside mainland China. We provide the name, contact details, purposes, method of processing, and categories of personal information of each overseas recipient when we request your consent, and on request, and you may exercise your rights against those recipients by contacting WinPlus. In addition to the rights in Section 11, you may request an explanation of our processing rules, and the next of kin of a deceased individual may exercise certain rights over that individual’s personal information.
 
 ### 12.4 Hong Kong SAR
 
@@ -174,7 +172,7 @@ We may update this Privacy Policy from time to time. The “Last Updated” date
 
 WinPlus Education and Technology Inc.
 
-Attn: Privacy Officer, [insert name]
+Attn: Privacy Officer
 
 Harvard Square, One Mifflin Place, Suite 400, Cambridge, MA 02138, USA
 

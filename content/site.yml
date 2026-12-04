@@ -5,16 +5,14 @@ company_legal: WinPlus Education and Technology Inc.
 name_local: 欧歌学院
 tagline: Bespoke pathways to the world's top universities
 
-# SEO: the site's real address. Change to https://www.winplus.org (or your domain) once the domain is connected.
-site_url: https://winplus-education.netlify.app
+# SEO: the site's real address.
+site_url: https://www.winplus.org
 default_image: /images/uploads/photos/yale-old-campus.webp
 meta_description: "WinPlus is a boutique, US-based education consultancy in Harvard Square. Mentors from Harvard, MIT, Yale and Stanford guide students to top universities through bespoke admissions counseling, research and internships, campus immersion and global conferences."
 # Search engine ownership codes. Paste only the code (the content="..." value) from Google Search Console, Bing Webmaster Tools or Baidu Ziyuan.
 google_site_verification: ""
 bing_site_verification: ""
 baidu_site_verification: ""
-# Google Analytics 4 measurement ID (e.g. G-XXXXXXX). Loads only after a visitor accepts analytics cookies.
-analytics_ga4_id: ""
 
 # Admission statistics (headline numbers and the acceptance-rate chart on Home and Our Results).
 # Hidden until the data is collected and verified. Set to true to show them again.
@@ -152,31 +150,17 @@ footer_disclaimer: "Admission outcomes depend on many factors and are never guar
 # Shown under every result, statistic, testimonial and case study (legal Part 6 §13)
 results_notice: "Individual results vary. Past results do not indicate or guarantee future outcomes. WinPlus does not guarantee admission to any institution. See our"
 
-# Footer legal links (legal Part 6 §2). "Cookie Settings" is added automatically.
+# Footer legal links (legal Part 6 §2).
 legal_links:
   - { label: Privacy Policy, link: privacy.html }
   - { label: Terms of Use, link: terms.html }
-  - { label: Terms of Service, link: terms-of-service.html }
-  - { label: Cookie Policy, link: cookies.html }
   - { label: Disclaimer, link: disclaimer.html }
   - { label: Accessibility, link: accessibility.html }
 
-# Cookie banner (legal Part 6 §3)
-cookie:
-  text: "We use strictly necessary cookies to operate this website. With your permission, we also use analytics cookies to understand how the website is used. You can change your choice at any time through Cookie Settings."
-  policy: See our Cookie Policy.
-  accept: Accept Cookies
-  reject: Reject
-  settings: Cookie Settings
-  save: Save choice
-  necessary_label: Strictly necessary
-  necessary_text: Required for the website to work. Always on.
-  analytics_label: Analytics
-  analytics_text: Helps us understand which pages are useful. Off unless you turn it on.
 
 # Form notices and consents (legal Part 6 §4–§9). Version is saved with every submission.
 consent:
-  version: "2026-11-12 draft"
+  version: "2026-12-04"
   inquiry_notice: "WinPlus will use the information you provide to respond to your inquiry and provide information about our programs, as described in our Privacy Policy. Fields marked * are required; if they are not completed, we may be unable to respond. Your information will be processed in the United States."
   marketing: "Yes, email me WinPlus newsletters, insights and event invitations. I can unsubscribe at any time."
   sender: "Emails are sent by WinPlus Education and Technology Inc., One Mifflin Place, Suite 400, Cambridge, MA 02138, USA · info@winplus.org."

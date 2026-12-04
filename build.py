@@ -68,7 +68,7 @@ COLLECTIONS = {
 }
 
 # Legal pages, in footer order (content/legal/<name>.md)
-LEGAL = ["privacy", "terms", "terms-of-service", "cookies", "disclaimer", "accessibility"]
+LEGAL = ["privacy", "terms", "disclaimer", "accessibility"]
 
 DATE_FORMATS = {
     "en": {"long": "%B %-d, %Y", "mon": "%b", "day": "%-d", "year": "%Y", "ym": "%b %Y", "weekday": "%A, %B %-d, %Y"},

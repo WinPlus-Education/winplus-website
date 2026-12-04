@@ -2,13 +2,12 @@
 title: Website Terms of Use
 seo_title: Website Terms of Use | WinPlus
 meta_description: The terms that govern use of the WinPlus website, including content, forms and online purchases.
-draft: 'Draft under legal review: final text to follow'
-effective: '[insert date]'
-updated_label: '[insert date]'
-updated: '2026-11-04'
+effective: 'December 4, 2026'
+updated_label: ''
+updated: '2026-12-04'
 ---
 
-These Website Terms of Use (“Terms of Use”) govern your access to and use of the website at [insert website URL], including its content, white papers, forms, and online purchasing functions (the “Website”), operated by WinPlus Education and Technology Inc. (“WinPlus,” “we,” “us,” or “our”). By accessing or using the Website, you agree to these Terms of Use and acknowledge our Privacy Policy and Cookie Policy. If you do not agree, do not use the Website.
+These Website Terms of Use (“Terms of Use”) govern your access to and use of the website at https://www.winplus.org, including its content, white papers, forms, and online purchasing functions (the “Website”), operated by WinPlus Education and Technology Inc. (“WinPlus,” “we,” “us,” or “our”). By accessing or using the Website, you agree to these Terms of Use and acknowledge our Privacy Policy. If you do not agree, do not use the Website.
 
 ## 1. Relationship to the Terms of Service
 
@@ -30,7 +29,7 @@ Prices are stated in U.S. dollars unless otherwise indicated and exclude applica
 
 ### 3.3 Payment Processing
 
-Payments are processed by [insert payment processor], a third-party payment processor, whose terms and privacy policy apply to your payment. You authorize WinPlus and its payment processor to charge the payment method you provide and represent that you are authorized to use that payment method.
+Payments are processed by a third-party payment processor, whose terms and privacy policy apply to your payment. You authorize WinPlus and its payment processor to charge the payment method you provide and represent that you are authorized to use that payment method.
 
 ### 3.4 Cancellations and Refunds
 
@@ -112,7 +111,7 @@ WinPlus may modify the Website or these Terms of Use at any time. Changes to the
 
 ### 15.1 Entire Agreement
 
-These Terms of Use, together with the Privacy Policy, the Cookie Policy, and, where applicable, the Program Terms, constitute the entire agreement between you and WinPlus regarding the Website.
+These Terms of Use, together with the Privacy Policy and, where applicable, the Program Terms, constitute the entire agreement between you and WinPlus regarding the Website.
 
 ### 15.2 Severability and Waiver
 

@@ -2,15 +2,12 @@
 title: Accessibility Statement
 seo_title: Accessibility Statement | WinPlus
 meta_description: WinPlus's commitment to an accessible website, the standard we follow and how to request assistance.
-draft: 'Draft under legal review: final text to follow'
-effective: ''
+effective: 'December 4, 2026'
 updated_label: ''
-updated: '2026-11-04'
+updated: '2026-12-04'
 ---
 
-**Last Reviewed:** [insert date]
-
-WinPlus Education and Technology Inc. (“WinPlus”) is committed to making the website at [insert website URL] (the “Website”) accessible to all users, including people with disabilities.
+WinPlus Education and Technology Inc. (“WinPlus”) is committed to making the website at https://www.winplus.org (the “Website”) accessible to all users, including people with disabilities.
 
 ## 1. Standard
 
@@ -28,7 +25,7 @@ WinPlus supports accessibility by:
 
 ## 3. Known Limitations
 
-[insert any known limitations identified in testing, or delete this Section.] Some third-party content and services, including the payment processor’s checkout page and embedded media, are outside WinPlus’ control and may not fully conform to WCAG 2.1 Level AA.
+Some third-party content and services, including payment pages and linked third-party platforms, are outside WinPlus’ control and may not fully conform to WCAG 2.1 Level AA.
 
 ## 4. Feedback and Assistance
 

@@ -169,7 +169,6 @@
       <p>© {{ year }} {{ site.company_legal }}{{ "" if site.company_legal.endswith(".") else "." }} {{ _("All rights reserved.") }}{% if site.company_cn %}<br><span class="legal-cn">{{ site.company_cn }}{% if site.tax_id_cn %} · {{ _("Unified social credit code") }} {{ site.tax_id_cn }}{% endif %}</span>{% endif %}</p>
       <ul>
         {% for l in site.legal_links %}<li><a href="{{ u(l.link) }}">{{ l.label }}</a></li>{% endfor %}
-        <li><button type="button" data-cookie-settings>{{ site.cookie.settings }}</button></li>
         <li><a href="{{ u('sitemap.html') }}">{{ _("Site Map") }}</a></li>
       </ul>
     </div>
@@ -188,22 +187,6 @@
   </div>
 </div>
 
-{# Cookie banner: strictly necessary cookies only until the visitor chooses (legal Part 6 §3) #}
-<div class="cookie" data-cookie role="dialog" aria-live="polite" aria-label="{{ _('Cookie preferences') }}" hidden>
-  <p>{{ site.cookie.text }} <a href="{{ u('cookies.html') }}">{{ site.cookie.policy }}</a></p>
-  <div class="btn-row">
-    <button class="btn btn-primary btn-sm" type="button" data-cookie-accept>{{ site.cookie.accept }}</button>
-    <button class="btn btn-primary btn-sm" type="button" data-cookie-reject>{{ site.cookie.reject }}</button>
-    <button class="btn btn-outline btn-sm" type="button" data-cookie-open>{{ site.cookie.settings }}</button>
-  </div>
-  <div class="cookie-prefs" data-cookie-prefs hidden>
-    <label><input type="checkbox" checked disabled> <span><strong>{{ site.cookie.necessary_label }}</strong><br>{{ site.cookie.necessary_text }}</span></label>
-    <label><input type="checkbox" data-cookie-analytics> <span><strong>{{ site.cookie.analytics_label }}</strong><br>{{ site.cookie.analytics_text }}</span></label>
-    <div><button class="btn btn-outline btn-sm" type="button" data-cookie-save>{{ site.cookie.save }}</button></div>
-  </div>
-</div>
-
-<script>window.WINPLUS = {analytics: {{ (site.analytics_ga4_id or "") | tojson }}};</script>
 <script src="{{ root }}assets/js/main.js?v={{ version }}" defer></script>
 <script>
   // Netlify Identity is only needed for editor invites/logins: load it only when the link carries a token.

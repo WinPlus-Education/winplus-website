@@ -649,7 +649,6 @@ legend { font-size: .8rem; font-weight: 600; letter-spacing: .06em; text-transfo
 .prose table { width: 100%; border-collapse: collapse; font-size: .9rem; }
 .prose th, .prose td { text-align: left; border-bottom: 1px solid var(--line); padding: .6rem .5rem; vertical-align: top; }
 .legal-meta { font-size: .85rem; color: var(--mute); }
-.draft-flag { display: inline-block; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; padding: .4em .8em; border: 1px solid var(--brass); color: var(--brass); margin-bottom: 1.5rem; }
 .legal-layout { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: clamp(32px, 6vw, 96px); align-items: start; }
 .legal-nav { position: sticky; top: calc(var(--header-h) + 24px); font-size: .9rem; }
 .legal-nav ul { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
@@ -733,12 +732,6 @@ legend { font-size: .8rem; font-weight: 600; letter-spacing: .06em; text-transfo
 @media (max-width: 1000px) { .footer-grid { grid-template-columns: repeat(2, 1fr); } .footer-brand { grid-column: 1 / -1; } }
 
 /* ---------- Cookie banner ---------- */
-.cookie { position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 110; max-width: 720px; margin-inline: auto; background: var(--white); color: var(--ink); border: 1px solid var(--line); box-shadow: 0 24px 60px rgba(15, 26, 43, .18); padding: 1.5rem 1.75rem; font-size: .88rem; }
-.cookie p { margin-bottom: 1rem; color: var(--mute); }
-.cookie .btn-row { gap: .6rem; }
-.cookie .btn { flex: 1 1 160px; }
-.cookie-prefs { border-top: 1px solid var(--line); margin-top: 1rem; padding-top: 1rem; display: grid; gap: .75rem; }
-.cookie-prefs label { display: flex; gap: .75rem; align-items: flex-start; }
 
 /* ---------- Misc ---------- */
 .sitemap-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 3rem 2rem; }

@@ -2,15 +2,12 @@
 title: 无障碍声明
 seo_title: 无障碍声明 | WinPlus
 meta_description: WinPlus 对网站无障碍访问的承诺、遵循的标准以及获取协助的方式。
-draft: 法律审阅中的草稿（中文版本由繁体转换，待律师确认）
-effective: ''
+effective: '2026年12月4日'
 updated_label: ''
-updated: '2026-11-04'
+updated: '2026-12-04'
 ---
 
-**最后检讨日期：** [填写日期]
-
-WinPlus Education and Technology Inc.（「WinPlus」）致力使网站 [填写网址]（「本网站」）可供所有用户（包括残疾人士）无障碍使用。
+WinPlus Education and Technology Inc.（「WinPlus」）致力使网站 https://www.winplus.org（「本网站」）可供所有用户（包括残疾人士）无障碍使用。
 
 ## 1. 标准
 
@@ -28,7 +25,7 @@ WinPlus 透过以下方式支援无障碍使用：
 
 ## 3. 已知限制
 
-[填写测试中发现之任何已知限制，或删除本条。] 部分第三方内容及服务（包括支付处理商之结帐页面及嵌入媒体）不受 WinPlus 控制，未必完全符合 WCAG 2.1 AA 级标准。
+部分第三方内容及服务（包括付款页面及所连结之第三方平台）不受 WinPlus 控制，未必完全符合 WCAG 2.1 AA 级标准。
 
 ## 4. 意见回馈及协助
 

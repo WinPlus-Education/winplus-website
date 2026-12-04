@@ -1,5 +1,5 @@
 // WinPlus site behaviour: header, menu, hero slideshow, marquee, reveal, filters,
-// carousel, gallery lightbox, consultation form rules and cookie consent.
+// carousel, gallery lightbox, consultation form rules.
 (function () {
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
@@ -211,35 +211,6 @@
     });
     if (location.hash === "#inquire") iOpen();
   }
-
-  // ---------- Cookie consent (legal Part 6 §3): analytics load only after consent ----------
-  var KEY = "wp_cookie_consent_v1";
-  var banner = $("[data-cookie]"), prefs = $("[data-cookie-prefs]"), box = $("[data-cookie-analytics]");
-  var read = function () { try { return JSON.parse(localStorage.getItem(KEY)); } catch (e) { return null; } };
-  var loadAnalytics = function () {
-    var id = window.WINPLUS && window.WINPLUS.analytics;
-    if (!id || window.__wpAnalytics) return;
-    window.__wpAnalytics = true;
-    var s = document.createElement("script"); s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(id);
-    document.head.appendChild(s);
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = function () { window.dataLayer.push(arguments); };
-    window.gtag("js", new Date()); window.gtag("config", id, { anonymize_ip: true });
-  };
-  var save = function (analytics) {
-    try { localStorage.setItem(KEY, JSON.stringify({ analytics: !!analytics, at: new Date().toISOString() })); } catch (e) {}
-    if (banner) banner.hidden = true;
-    if (analytics) loadAnalytics();
-  };
-  var choice = read();
-  if (choice && choice.analytics) loadAnalytics();
-  if (banner && !choice) banner.hidden = false;
-  var on = function (sel, fn) { $$(sel).forEach(function (b) { b.addEventListener("click", fn); }); };
-  on("[data-cookie-accept]", function () { save(true); });
-  on("[data-cookie-reject]", function () { save(false); });
-  on("[data-cookie-open]", function () { prefs.hidden = !prefs.hidden; });
-  on("[data-cookie-save]", function () { save(box && box.checked); });
-  on("[data-cookie-settings]", function () { var c = read(); if (box) box.checked = !!(c && c.analytics); banner.hidden = false; prefs.hidden = false; });
 
   // ---------- Fallback: text labels on social buttons if the icon font fails ----------
   window.addEventListener("load", function () {

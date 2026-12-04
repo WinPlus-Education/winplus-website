@@ -7,7 +7,6 @@ tagline: 为每一位学生定制的名校之路
 
 default_image: /images/uploads/photos/yale-old-campus.webp
 meta_description: "WinPlus 欧歌学院是总部位于美国哈佛广场的精品升学规划机构。哈佛、MIT、耶鲁、斯坦福导师为每位学生定制升学规划，结合科研与实习、美国名校深度研学和国际会议，助力学生进入世界顶尖大学。"
-analytics_ga4_id: ""
 
 # Admission statistics (headline numbers and the acceptance-rate chart on Home and Our Results).
 # Hidden until the data is collected and verified. Set to true to show them again.
@@ -144,25 +143,12 @@ results_notice: "个人结果因人而异。过往成果不代表或保证未来
 legal_links:
   - { label: 隐私政策, link: privacy.html }
   - { label: 网站使用条款, link: terms.html }
-  - { label: 服务条款, link: terms-of-service.html }
-  - { label: Cookie 政策, link: cookies.html }
   - { label: 免责声明, link: disclaimer.html }
   - { label: 无障碍声明, link: accessibility.html }
 
-cookie:
-  text: "我们使用必要 Cookie 以维持本网站运行。在您同意的情况下，我们也会使用分析 Cookie 来了解网站的使用情况。您可以随时通过“Cookie 设置”更改您的选择。"
-  policy: 查看 Cookie 政策。
-  accept: 接受 Cookie
-  reject: 拒绝
-  settings: Cookie 设置
-  save: 保存选择
-  necessary_label: 必要 Cookie
-  necessary_text: 网站运行所必需，始终开启。
-  analytics_label: 分析 Cookie
-  analytics_text: 帮助我们了解哪些页面有用。除非您开启，否则保持关闭。
 
 consent:
-  version: "2026-11-12 draft"
+  version: "2026-12-04"
   inquiry_notice: "WinPlus 将使用您提供的信息回复您的咨询并提供项目信息，详见我们的隐私政策。标有 * 的为必填项；如未填写，我们可能无法回复。您的信息将在美国处理。"
   marketing: "是的，我愿意通过电子邮件接收 WinPlus 的通讯、升学洞察与活动邀请，可随时退订。"
   sender: "邮件发件方：WinPlus Education and Technology Inc.，One Mifflin Place, Suite 400, Cambridge, MA 02138, USA · info@winplus.org。"

@@ -62,10 +62,6 @@ collections:
       label: Baidu site verification
       required: false
       widget: string
-    - name: analytics_ga4_id
-      label: Analytics ga4 id
-      required: false
-      widget: string
     - name: show_admission_stats
       label: Show admission statistics (Home and Our Results)
       required: false
@@ -303,52 +299,6 @@ collections:
         required: false
         widget: string
       summary: '{{fields.label}}'
-    - name: cookie
-      label: Cookie banner (legal)
-      required: false
-      widget: object
-      collapsed: true
-      fields:
-      - name: text
-        label: Text
-        required: false
-        widget: text
-      - name: policy
-        label: Policy
-        required: false
-        widget: string
-      - name: accept
-        label: Accept
-        required: false
-        widget: string
-      - name: reject
-        label: Reject
-        required: false
-        widget: string
-      - name: settings
-        label: Settings
-        required: false
-        widget: string
-      - name: save
-        label: Save
-        required: false
-        widget: string
-      - name: necessary_label
-        label: Necessary label
-        required: false
-        widget: string
-      - name: necessary_text
-        label: Necessary text
-        required: false
-        widget: string
-      - name: analytics_label
-        label: Analytics label
-        required: false
-        widget: string
-      - name: analytics_text
-        label: Analytics text
-        required: false
-        widget: string
     - name: consent
       label: Form notices & consents (legal)
       required: false
@@ -3086,47 +3036,6 @@ collections:
       label: 'SEO: Google description (about 150 characters)'
       required: false
       widget: text
-    - name: draft
-      label: Draft
-      required: false
-      widget: string
-    - name: effective
-      label: Effective
-      required: false
-      widget: string
-    - name: updated_label
-      label: Updated label
-      required: false
-      widget: string
-    - name: updated
-      label: Updated
-      required: false
-      widget: datetime
-      format: YYYY-MM-DD
-    - name: body
-      label: Text
-      required: false
-      widget: markdown
-  - name: cookies
-    label: Cookies
-    file: content/legal/cookies.md
-    fields:
-    - name: title
-      label: Title
-      required: false
-      widget: string
-    - name: seo_title
-      label: 'SEO: browser tab & Google title'
-      required: false
-      widget: string
-    - name: meta_description
-      label: 'SEO: Google description (about 150 characters)'
-      required: false
-      widget: text
-    - name: draft
-      label: Draft
-      required: false
-      widget: string
     - name: effective
       label: Effective
       required: false
@@ -3160,10 +3069,6 @@ collections:
       label: 'SEO: Google description (about 150 characters)'
       required: false
       widget: text
-    - name: draft
-      label: Draft
-      required: false
-      widget: string
     - name: effective
       label: Effective
       required: false
@@ -3197,47 +3102,6 @@ collections:
       label: 'SEO: Google description (about 150 characters)'
       required: false
       widget: text
-    - name: draft
-      label: Draft
-      required: false
-      widget: string
-    - name: effective
-      label: Effective
-      required: false
-      widget: string
-    - name: updated_label
-      label: Updated label
-      required: false
-      widget: string
-    - name: updated
-      label: Updated
-      required: false
-      widget: datetime
-      format: YYYY-MM-DD
-    - name: body
-      label: Text
-      required: false
-      widget: markdown
-  - name: terms-of-service
-    label: Terms Of Service
-    file: content/legal/terms-of-service.md
-    fields:
-    - name: title
-      label: Title
-      required: false
-      widget: string
-    - name: seo_title
-      label: 'SEO: browser tab & Google title'
-      required: false
-      widget: string
-    - name: meta_description
-      label: 'SEO: Google description (about 150 characters)'
-      required: false
-      widget: text
-    - name: draft
-      label: Draft
-      required: false
-      widget: string
     - name: effective
       label: Effective
       required: false
@@ -3271,10 +3135,6 @@ collections:
       label: 'SEO: Google description (about 150 characters)'
       required: false
       widget: text
-    - name: draft
-      label: Draft
-      required: false
-      widget: string
     - name: effective
       label: Effective
       required: false
@@ -3328,10 +3188,6 @@ collections:
       label: 'SEO: Google description (about 150 characters)'
       required: false
       widget: text
-    - name: analytics_ga4_id
-      label: Analytics ga4 id
-      required: false
-      widget: string
     - name: show_admission_stats
       label: Show admission statistics (Home and Our Results)
       required: false
@@ -3581,52 +3437,6 @@ collections:
         required: false
         widget: string
       summary: '{{fields.label}}'
-    - name: cookie
-      label: Cookie banner (legal)
-      required: false
-      widget: object
-      collapsed: true
-      fields:
-      - name: text
-        label: Text
-        required: false
-        widget: text
-      - name: policy
-        label: Policy
-        required: false
-        widget: string
-      - name: accept
-        label: Accept
-        required: false
-        widget: string
-      - name: reject
-        label: Reject
-        required: false
-        widget: string
-      - name: settings
-        label: Settings
-        required: false
-        widget: string
-      - name: save
-        label: Save
-        required: false
-        widget: string
-      - name: necessary_label
-        label: Necessary label
-        required: false
-        widget: string
-      - name: necessary_text
-        label: Necessary text
-        required: false
-        widget: string
-      - name: analytics_label
-        label: Analytics label
-        required: false
-        widget: string
-      - name: analytics_text
-        label: Analytics text
-        required: false
-        widget: string
     - name: consent
       label: Form notices & consents (legal)
       required: false
@@ -6360,47 +6170,6 @@ collections:
       label: 'SEO: Google description (about 150 characters)'
       required: false
       widget: text
-    - name: draft
-      label: Draft
-      required: false
-      widget: string
-    - name: effective
-      label: Effective
-      required: false
-      widget: string
-    - name: updated_label
-      label: Updated label
-      required: false
-      widget: string
-    - name: updated
-      label: Updated
-      required: false
-      widget: datetime
-      format: YYYY-MM-DD
-    - name: body
-      label: Text
-      required: false
-      widget: markdown
-  - name: cookies
-    label: Cookies
-    file: content/zh/legal/cookies.md
-    fields:
-    - name: title
-      label: Title
-      required: false
-      widget: string
-    - name: seo_title
-      label: 'SEO: browser tab & Google title'
-      required: false
-      widget: string
-    - name: meta_description
-      label: 'SEO: Google description (about 150 characters)'
-      required: false
-      widget: text
-    - name: draft
-      label: Draft
-      required: false
-      widget: string
     - name: effective
       label: Effective
       required: false
@@ -6434,10 +6203,6 @@ collections:
       label: 'SEO: Google description (about 150 characters)'
       required: false
       widget: text
-    - name: draft
-      label: Draft
-      required: false
-      widget: string
     - name: effective
       label: Effective
       required: false
@@ -6471,47 +6236,6 @@ collections:
       label: 'SEO: Google description (about 150 characters)'
       required: false
       widget: text
-    - name: draft
-      label: Draft
-      required: false
-      widget: string
-    - name: effective
-      label: Effective
-      required: false
-      widget: string
-    - name: updated_label
-      label: Updated label
-      required: false
-      widget: string
-    - name: updated
-      label: Updated
-      required: false
-      widget: datetime
-      format: YYYY-MM-DD
-    - name: body
-      label: Text
-      required: false
-      widget: markdown
-  - name: terms-of-service
-    label: Terms Of Service
-    file: content/zh/legal/terms-of-service.md
-    fields:
-    - name: title
-      label: Title
-      required: false
-      widget: string
-    - name: seo_title
-      label: 'SEO: browser tab & Google title'
-      required: false
-      widget: string
-    - name: meta_description
-      label: 'SEO: Google description (about 150 characters)'
-      required: false
-      widget: text
-    - name: draft
-      label: Draft
-      required: false
-      widget: string
     - name: effective
       label: Effective
       required: false
@@ -6545,10 +6269,6 @@ collections:
       label: 'SEO: Google description (about 150 characters)'
       required: false
       widget: text
-    - name: draft
-      label: Draft
-      required: false
-      widget: string
     - name: effective
       label: Effective
       required: false

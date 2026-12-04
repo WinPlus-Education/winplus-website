@@ -8,7 +8,6 @@
       <ul>{% for s, t in legal_pages %}<li><a href="{{ u(s ~ '.html') }}"{% if s == stem %} aria-current="page"{% endif %}>{{ t }}</a></li>{% endfor %}</ul>
     </nav>
     <div>
-      {% if page.draft %}<p class="draft-flag">{{ page.draft }}</p>{% endif %}
       <p class="legal-meta">{% if page.effective %}{{ _("Effective date") }}: {{ page.effective }} · {% endif %}{{ _("Last updated") }}: {{ page.updated_label or (page.updated | date_fmt("long")) }}</p>
       <div class="prose">{{ page.body | safe }}</div>
     </div>

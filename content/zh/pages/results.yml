@@ -48,7 +48,7 @@ schools:
 - name: Caltech
   general_rate: ''
   winplus_rate: ''
-  logo: /images/uploads/logos/caltech.png
+  logo: /images/uploads/universities/caltech.png
 - name: Duke
   general_rate: ''
   winplus_rate: ''
@@ -85,7 +85,7 @@ offer_tiers:
     logo: /images/uploads/universities/yale.png
     note: ''
   - name: 加州理工学院
-    logo: /images/uploads/logos/caltech.png
+    logo: /images/uploads/universities/caltech.png
     note: ''
   - name: 斯坦福大学
     logo: /images/uploads/logos/stanford.png
@@ -202,10 +202,10 @@ offer_tiers:
     logo: /images/uploads/universities/northeastern.png
     note: ''
   - name: 维拉诺瓦大学
-    logo: ''
+    logo: /images/uploads/universities/villanova.png
     note: ''
   - name: 凯斯西储大学
-    logo: ''
+    logo: /images/uploads/universities/case-western.png
     note: ''
   - name: 理海大学
     logo: /images/uploads/universities/lehigh.png

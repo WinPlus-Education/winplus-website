@@ -111,7 +111,7 @@ partners:
   - { name: 斯坦福大学, logo: /images/uploads/logos/stanford.png }
   - { name: 耶鲁大学, logo: /images/uploads/logos/yale.png }
   - { name: Meta, logo: /images/uploads/logos/meta.png }
-  - { name: 加州理工学院, logo: /images/uploads/logos/caltech.png }
+  - { name: 加州理工学院, logo: /images/uploads/universities/caltech.png }
   - { name: Apple, logo: /images/uploads/logos/apple.png }
   - { name: 哥伦比亚大学, logo: /images/uploads/logos/columbia.png }
   - { name: Microsoft, logo: /images/uploads/logos/microsoft.png }

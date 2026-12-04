@@ -1,0 +1,49 @@
+order: 6
+title: Australia, Hong Kong & Singapore Admissions
+short_title: Australia, Hong Kong & Singapore
+interest: Australia, Hong Kong & Singapore Admissions
+seo_title: 'Australia, Hong Kong & Singapore University Admissions | WinPlus'
+meta_description: 'Admissions counseling for leading universities in Australia, Hong Kong and Singapore: HKU, HKUST, CUHK, NUS, NTU, Melbourne, Sydney and ANU, for undergraduate and one-year master''s degrees.'
+summary: Undergraduate and graduate applications to leading universities in Australia, Hong Kong and Singapore, often alongside US or UK applications.
+eyebrow: Australia, Hong Kong & Singapore
+title_long: 'Australia, Hong Kong and Singapore: undergraduate and graduate'
+image: /images/uploads/campus/sydney.webp
+image_alt: The Quadrangle, University of Sydney
+who: Students applying to undergraduate programs in Australia, Hong Kong or Singapore, and graduates applying for master's and research degrees, including the one-year master's programs Hong Kong and Singapore are known for.
+system: 'Three systems with one thing in common: they admit mainly on academic results into a specific program. Australia converts ATAR, IB, A-Levels, AP and national results into course entry scores, with February and July intakes. In Hong Kong, students with international qualifications apply directly to each university through non-JUPAS admission, often in rounds. In Singapore, NUS, NTU and SMU review applications by program, and some add interviews, tests or portfolios. At graduate level, one-year taught master''s degrees in Hong Kong and Singapore move fast, with rolling rounds that reward early, well-prepared applications.'
+challenges_intro: Each system rewards precise planning around grades, programs and calendars, and families applying to several regions need one plan that holds them together.
+challenges:
+- challenge: Entry scores differ by curriculum and country
+  title: Program and entry planning
+  text: We match students to programs using each university's published requirements for IB, A-Levels, AP, the Gaokao and other national systems, and build a balanced list across the three regions.
+- challenge: Three calendars, plus the US or UK
+  title: One coordinated application plan
+  text: Hong Kong non-JUPAS rounds, Singapore deadlines and Australian intakes, timed alongside any US, UK or Canadian applications so no deadline or document is missed.
+- challenge: Interviews and assessments decide competitive places
+  title: Interview and assessment preparation
+  text: Mock interviews and preparation for the interviews, written assessments and portfolios that competitive programs in Hong Kong and Singapore use, and for course-specific tests in Australia.
+- challenge: One-year master's programs fill early
+  title: Fast, focused graduate applications
+  text: Program selection, essays and CVs tailored to each program, and interview preparation for one-year master's degrees in Hong Kong and Singapore and coursework or research degrees in Australia, including research proposals and supervisor outreach.
+timeline_title: A typical application year
+timeline:
+- when: 12 months out
+  text: Program shortlist across Australia, Hong Kong and Singapore, checked against entry requirements for the student's curriculum.
+- when: Sep–Jan
+  text: Hong Kong non-JUPAS undergraduate applications, often in rounds; early rounds for one-year master's programs in Hong Kong and Singapore.
+- when: Oct–Feb
+  text: Singapore undergraduate applications for most international qualifications; interviews and assessments where required.
+- when: Aug–Dec
+  text: Australian applications for the February intake.
+- when: Dec–May
+  text: Offers, often conditional on final results; master's offers arrive by round.
+- when: Jul–Aug
+  text: Mid-year intake in Australia; the academic year begins in Hong Kong and Singapore.
+outcomes_text: 'Recent offers earned by WinPlus students include:'
+outcomes:
+- name: The University of Hong Kong (HKU)
+  logo: /images/uploads/universities/hku.png
+- name: Hong Kong University of Science and Technology (HKUST)
+  logo: /images/uploads/universities/hkust.png
+- name: Nanyang Technological University (NTU Singapore)
+  logo: /images/uploads/universities/ntu.png

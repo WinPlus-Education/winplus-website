@@ -4,54 +4,57 @@ date: '2026-11-14T09:00:00'
 time_label: November 14, 2026
 type: Speaking Engagement
 category: speaking
-location: Geneva, Switzerland
+location: The Ritz-Carlton Hotel de la Paix, Geneva, Switzerland
 city: Geneva, Switzerland
 partner: Educators Without Borders International
 partner_label: Organized by
-image: /images/uploads/campus/geneva-conference-room.webp
-image_alt: A conference room at the Palais des Nations, Geneva
-summary: WinPlus co-founder Cathy Guo joined policymakers, researchers and NGO leaders in Geneva to explore how AI can widen access to education for less advantaged communities.
-statement: Can AI close the education gap instead of widening it? In Geneva, WinPlus joined the conversation.
-details: 'More than 250 million children worldwide are out of school, and every new wave of technology risks widening the gap between the Global North and South. Used wisely and under clear ethical standards, artificial intelligence can help close it, through self-directed learning, machine translation, digital literacy and distance education in remote, conflict-affected and disaster-hit regions.
+image: /images/uploads/campus/geneva-rhone-flags.webp
+image_alt: Flags on the Pont du Mont-Blanc over the Rhône, Geneva
+summary: WinPlus co-founder Cathy Guo moderated the opening policy session and spoke on applied models of learning at an international symposium in Geneva, alongside speakers from UCL, Fordham University and the University of Amsterdam.
+statement: Can AI close the education gap instead of widening it? In Geneva, WinPlus helped lead the conversation.
+details: 'Convened by Educators Without Borders International at The Ritz-Carlton Hotel de la Paix in Geneva, *Artificial Intelligence as a Bridge to Educational Justice: The International Responsibility for Empowering Less Advantaged Communities* brought together university leaders, policymakers, technologists and educators from more than ten countries. Across four sessions, from policy and ethics to infrastructure and teacher training, speakers asked how AI can widen access to education rather than deepen existing gaps.
 
 
-  Convened by Educators Without Borders International, the symposium brought together executives, international NGOs, policymakers and leading researchers from Europe with educators from less advantaged communities, to build a practical vision and actionable recommendations, from low-cost connectivity to teacher training and sustainable funding.
+  WinPlus co-founder **Cathy Guo** moderated Session 1, on the conceptual and policy framework for AI and educational justice, with a panel that included a former Press Secretary to the President of India, an information-law scholar from the University of Amsterdam, the co-founder of Geneva-based learning-technology company Beekee and the founding chairman of the Religion & Security Council.
 
 
-  WinPlus co-founder **Cathy Guo** moderated the opening session on AI and educational justice and spoke in the session on pioneering experiences and applied models, drawing on WinPlus''s work connecting students with mentors and real-world learning across borders.'
+  In Session 2, on pioneering experiences and applied models, she spoke alongside Prof. Dr. Husna Ahmad OBE of University College London and Li Jing, Dean of Program at Baret Scholars, drawing on WinPlus''s model: connecting students with mentors from leading universities and companies, and with real research, real projects and real international stages.
+
+
+  *Speaker titles as published in the organizer''s programme. Participation does not imply that any speaker or institution endorses WinPlus.*'
 facts:
-- number: 250M+
-  label: Children out of school worldwide, as cited by the organizers
-- number: '4'
-  label: Expert sessions, from policy to the classroom
-- number: '1'
-  label: Closing declaration and roadmap for donors and UN bodies
+- number: '14'
+  label: Speakers on the programme
+- number: 10+
+  label: Countries represented, from Finland to Kenya and Indonesia
+- number: '2'
+  label: Roles for Cathy Guo, as moderator and speaker
 highlights_title: Cathy Guo at the symposium
 highlights:
 - title: Moderating the policy debate
-  text: 'Cathy Guo chaired Session 1 on the conceptual and policy framework: AI and educational justice, with speakers on ethics, governance and international policy.'
+  text: 'Cathy Guo chaired Session 1, the conceptual and policy framework for AI and educational justice, leading a panel on ethics, data governance, linguistic diversity and human rights.'
 - title: Speaking on applied models
-  text: In Session 2, she joined speakers presenting pioneering experiences and applied models of AI-enabled learning that can travel to new contexts.
-- title: A global conversation
-  text: Opening remarks by H.E. Dr. Ali Alnuaimi, with researchers, NGO leaders and educators from Europe, Asia, Africa and beyond.
+  text: In Session 2, she shared how WinPlus connects students with expert mentors and real-world projects across borders, alongside a UCL computer-science professor and an international education leader.
+- title: A distinguished global program
+  text: Speakers included Fordham University's Vice President and CIO, faculty from UCL and the Universities of Amsterdam and Helsinki, and education leaders from Nepal, Kenya, Indonesia and Thailand.
 arc_title: The program
 arc:
-- label: Opening
+- label: '09:00'
   title: Opening remarks
-  text: H.E. Dr. Ali Alnuaimi opened the symposium.
-- label: Session 1
-  title: AI and educational justice
-  text: The conceptual and policy framework, moderated by Cathy Guo.
-- label: Session 2
-  title: Pioneering experiences
-  text: Applied models that work in practice, with Cathy Guo among the speakers.
-- label: Session 3
-  title: Digital infrastructure
-  text: Closing the connectivity and device gap with low-cost solutions.
-- label: Session 4
-  title: Teachers and institutions
-  text: Preparing teachers to use AI responsibly in resource-limited settings.
+  text: H.E. Dr. Ali Rashid Al Nuaimi, President of Educators Without Borders International.
+- label: '09:30'
+  title: 'Session 1: AI and educational justice'
+  text: The conceptual and policy framework, moderated by Cathy Guo, with Jacques Bøgh (Beekee), S. N. Sahu, Dr. Els De Busser (University of Amsterdam) and Emiliano Stornelli (Religion & Security Council).
+- label: '11:15'
+  title: 'Session 2: Pioneering experiences'
+  text: Applied models that work in practice, with Prof. Dr. Husna Ahmad OBE (UCL), Cathy Guo (WinPlus) and Li Jing (Baret Scholars).
+- label: '13:30'
+  title: 'Session 3: Digital infrastructure'
+  text: Technical challenges and solutions, with Dr. Anand Padmanabhan (Fordham University), Prof. Dr. Nur Hidayah (YPMIC, Indonesia) and Dr. Musakkid Himphinit (Fatoni University, Thailand).
+- label: '14:45'
+  title: 'Session 4: Teachers and institutions'
+  text: Teacher preparation and capacity building, with Swati Thapa (ISDC, Nepal), Dr. Scholar Wayua Kiilu (St. Paul's University, Kenya) and Heidi Rautionmaa (University of Helsinki).
 gallery: []
 testimonials: []
 seo_title: AI as a Bridge to Educational Justice, Geneva Symposium | WinPlus
-meta_description: WinPlus co-founder Cathy Guo joined the Educators Without Borders International symposium in Geneva on AI and educational justice.
+meta_description: WinPlus co-founder Cathy Guo moderated and spoke at the Educators Without Borders International symposium on AI and educational justice in Geneva, November 14, 2026.

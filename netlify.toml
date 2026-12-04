@@ -147,3 +147,11 @@
   from = "/zh/events/harvard-stanford-immersion.html"
   to = "/zh/events/2025-summer-campus-immersion.html"
   status = 301
+[[redirects]]
+  from = "/admissions/australia.html"
+  to = "/admissions/asia-pacific.html"
+  status = 301
+[[redirects]]
+  from = "/zh/admissions/australia.html"
+  to = "/zh/admissions/asia-pacific.html"
+  status = 301

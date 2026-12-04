@@ -44,7 +44,7 @@ nav:
       - { label: US High School Admissions, link: admissions/us-high-school.html }
       - { label: UK Admissions, link: admissions/uk.html }
       - { label: Canada Admissions, link: admissions/canada.html }
-      - { label: Australia Admissions, link: admissions/australia.html }
+      - { label: "Australia, Hong Kong & Singapore", link: admissions/asia-pacific.html }
   - label: Research & Internships
     link: research.html
     match: research/

@@ -66,9 +66,9 @@ schools:
   winplus_rate: ''
   logo: /images/uploads/universities/uchicago.png
 footnote: '* 基于 WinPlus 指导学生，[年份]届。整体录取率来自各校公布数据。[补充统计方法。]'
-offers_eyebrow: 录取墙
-offers_title: 我们的学生被这些大学录取
-offers_intro: 2024–2026 年 WinPlus 学员获得本科或研究生录取的院校，涵盖常春藤、美国 Top 50 与英国 G5。
+offers_eyebrow: 目标院校
+offers_title: 学员瞄准的顶尖大学
+offers_intro: 常春藤与美国 Top 30、美国 Top 50 以及英国 G5，是 WinPlus 学员最常申请的目标院校。学员在每一类院校中都获得过本科或研究生录取，详见下方案例。
 offer_tiers:
 - label: 常春藤与美国 Top 30
   schools:
@@ -217,7 +217,7 @@ offer_tiers:
   - name: 伦敦政治经济学院
     logo: /images/uploads/universities/lse.png
     note: ''
-offers_note: 部分本科及研究生录取名单。美国院校分类依据《美国新闻与世界报道》2027 年全美最佳大学排名。
+offers_note: WinPlus 学员最常申请的院校。院校标志仅作识别用途，并不表示所列每一所大学均录取过 WinPlus 学员，亦不表示与 WinPlus 存在任何关联。美国院校分类依据《美国新闻与世界报道》2027 年全美最佳大学排名。
 cases_title: 精选案例与学员故事
 cases_intro: 截然不同的起点，同一种方法：围绕学生本人制定规划。
 cases:

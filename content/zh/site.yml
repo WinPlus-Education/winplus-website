@@ -40,7 +40,7 @@ nav:
       - { label: 美高申请, link: admissions/us-high-school.html }
       - { label: 英国留学申请, link: admissions/uk.html }
       - { label: 加拿大留学申请, link: admissions/canada.html }
-      - { label: 澳洲留学申请, link: admissions/australia.html }
+      - { label: 澳洲、香港与新加坡申请, link: admissions/asia-pacific.html }
   - label: 科研与实习
     link: research.html
     match: research/

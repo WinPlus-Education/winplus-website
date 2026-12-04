@@ -44,11 +44,12 @@
     {% endif %}
     <p class="notice">{{ r.note }}</p>
     {% elif results_data.offer_tiers %}
-    {% set t = results_data.offer_tiers[0] %}
+    {% for t in results_data.offer_tiers %}{% if loop.first or loop.last %}
     <div class="wall-tier">
       <h3>{{ t.label }}</h3>
       {{ school_cards(t.schools) }}
     </div>
+    {% endif %}{% endfor %}
     {% endif %}
     {{ results_notice() }}
   </div>

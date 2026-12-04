@@ -34,6 +34,13 @@ Some pages embed content from third parties, such as video players or payment fo
 
 ### 3.4 Cookie Providers
 
+| Provider | Purpose | Category | Where Used | Maximum Duration |
+|---|---|---|---|---|
+| WinPlus (cookie banner) | Stores your cookie choices | Strictly necessary | All pages | [12 months] |
+| [insert payment processor] | Fraud prevention and secure payment | Strictly necessary | Checkout page only | [insert] |
+| [insert analytics provider] | Website traffic and article readership statistics | Analytics | All pages, only after consent | [insert] |
+
+
 [Confirm each entry against a scan of the production Website before publication.]
 
 ## 4. Managing Your Preferences

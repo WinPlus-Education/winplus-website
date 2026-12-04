@@ -104,6 +104,18 @@ We may photograph or record programs, including online sessions, in accordance w
 
 We retain personal information only as long as necessary for the purposes described in this Privacy Policy or as required by law:
 
+| Category | Retention Period |
+|---|---|
+| Inquiries not resulting in enrollment | 12 months after last contact |
+| Program records (session notes, progress information, application materials) | 12 months after completion of services, unless the family requests earlier deletion |
+| Signed agreements, consent forms, and payment and refund records | 6 years after the end of the program, as required for tax purposes and to establish or defend legal claims |
+| Records relating to child-safeguarding incidents | As required by law and our Incident Reporting and Response Policy |
+| Class recordings | As set out in our Online Class Recording and Content Usage Policy (no longer than 90 days) |
+| Newsletter subscriptions | Until you unsubscribe; only your email address is then retained, on a suppression list, to honor the opt-out |
+| Website analytics data | No longer than [14] months |
+| Hosting server logs | As set by our hosting provider, not to exceed [30] days [confirm with Netlify] |
+
+
 Personal information of children is retained only as long as reasonably necessary to provide the relevant program and meet legal obligations, and is never retained indefinitely. At the end of the applicable period, personal information is securely deleted or de-identified in accordance with our Document Retention and Destruction Policy.
 
 ## 10. International Data Transfers

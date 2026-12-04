@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "macros.html" import page_hero, head, photo, btn, cta_band, post_card, event_card, program_card, ld with context %}
+{% from "macros.html" import page_hero, head, photo, btn, cta_band, post_card, event_card, program_card, ld, results_notice with context %}
 {% block title %}{{ post.seo_title or post.title }} | {{ site.name }}{% endblock %}
 {% block description %}{{ post.summary }}{% endblock %}
 {% block og_type %}article{% endblock %}
@@ -17,6 +17,7 @@
 <article class="section article-section">
   <div class="container">
     <div class="article-body prose">{{ body | safe }}</div>
+    {{ results_notice() }}
   </div>
 </article>
 

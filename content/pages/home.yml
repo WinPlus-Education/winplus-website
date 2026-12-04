@@ -32,7 +32,7 @@ hero:
 results:
   eyebrow: Our Results
   title: Outcomes at the most selective universities
-  text: WinPlus students earn offers from the Ivy League and the US Top 30 at rates far above each university's overall admit rate.
+  text: Universities in the Ivy League and the US Top 30 where WinPlus students have earned undergraduate or graduate offers.
   stats:
   - number: 100+
     label: Students advised since 2020
@@ -133,9 +133,9 @@ team:
   featured:
   - cathy-guo
   - cedric-pan
-  - jeffrey-hoffman
-  - steve-kelman
+  - le-cong
   - rachel-morgan
+  - mike-medavoy
   link_text: Meet our full team
   link: team.html
 stories:

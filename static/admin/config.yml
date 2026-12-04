@@ -66,6 +66,11 @@ collections:
       label: Analytics ga4 id
       required: false
       widget: string
+    - name: show_admission_stats
+      label: Show admission statistics (Home and Our Results)
+      required: false
+      widget: boolean
+      default: false
     - name: founded
       label: Founded
       required: false
@@ -597,6 +602,11 @@ collections:
       label: Leaders link text
       required: false
       widget: string
+    - name: leaders
+      label: Team members shown next to the founders (ids)
+      required: false
+      widget: list
+      field: { name: id, label: Person id, widget: string }
     - name: schools_title
       label: Schools title
       required: false
@@ -2870,6 +2880,10 @@ collections:
     label: Arc unit
     required: false
     widget: string
+  - name: arc_eyebrow
+    label: Arc eyebrow
+    required: false
+    widget: string
   - name: arc_title
     label: Arc title
     required: false
@@ -2896,6 +2910,10 @@ collections:
     widget: string
   - name: cta_link
     label: Button link
+    required: false
+    widget: string
+  - name: inquire_link
+    label: Inquire link (optional, e.g. mailto:)
     required: false
     widget: string
   - name: no_inquire
@@ -3250,6 +3268,11 @@ collections:
       label: Analytics ga4 id
       required: false
       widget: string
+    - name: show_admission_stats
+      label: Show admission statistics (Home and Our Results)
+      required: false
+      widget: boolean
+      default: false
     - name: founded
       label: Founded
       required: false
@@ -3793,6 +3816,11 @@ collections:
       label: Leaders link text
       required: false
       widget: string
+    - name: leaders
+      label: Team members shown next to the founders (ids)
+      required: false
+      widget: list
+      field: { name: id, label: Person id, widget: string }
     - name: schools_title
       label: Schools title
       required: false
@@ -6066,6 +6094,10 @@ collections:
     label: Arc unit
     required: false
     widget: string
+  - name: arc_eyebrow
+    label: Arc eyebrow
+    required: false
+    widget: string
   - name: arc_title
     label: Arc title
     required: false
@@ -6092,6 +6124,10 @@ collections:
     widget: string
   - name: cta_link
     label: Button link
+    required: false
+    widget: string
+  - name: inquire_link
+    label: Inquire link (optional, e.g. mailto:)
     required: false
     widget: string
   - name: no_inquire

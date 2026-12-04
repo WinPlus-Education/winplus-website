@@ -4,6 +4,7 @@
 {% block content %}
 {{ page_hero(page, [[page.eyebrow, "results.html"]]) }}
 
+{% if site.show_admission_stats %}
 <section class="section">
   <div class="container">
     {{ stats(page.stats, page.stats_note) }}
@@ -13,6 +14,7 @@
     {{ results_notice() }}
   </div>
 </section>
+{% endif %}
 
 <section class="section s-ivory">
   <div class="container">

@@ -1,5 +1,5 @@
 seo_title: 导师团队 | 哈佛、MIT、斯坦福导师与顾问 | WinPlus 欧歌学院
-meta_description: 认识 WinPlus 欧歌学院的创始人、顾问与导师：MIT 与哈佛教授、前 NASA 宇航员、NASA 科学家、藤校校友面试官，以及来自 Meta、微软、苹果的行业导师。
+meta_description: 认识 WinPlus 欧歌学院的创始人、顾问与导师：斯坦福教授、NASA 科学家、好莱坞制片人、前耶鲁本科面试官，以及来自哈佛、MIT、加州理工的研究者和 Meta、微软的行业导师。
 eyebrow: 导师团队
 title: 每一位 WinPlus 学生背后的导师
 intro: 来自世界顶尖大学与企业的教授、科学家、校友面试官和行业领袖，直接指导我们的学生。
@@ -28,18 +28,6 @@ people:
 
     其团队研究 CRISPR、大段基因插入、单细胞分析及干细胞疾病模型，并通过 CRISPR-GPT 等项目探索 AI 辅助基因编辑。在 WinPlus 活动中，他带领学生参观斯坦福干细胞研究所，讲授前沿基因编辑研究，介绍基因、细胞功能与疾病之间的关系。'
   founder: false
-- id: harper-gu
-  name: Harper Gu
-  initials: HG
-  title: 软件工程师 · Apple 工作背景
-  education: ''
-  photo: ''
-  bio: 'Harper Gu 是拥有 Apple 工作背景的软件工程师。[请补充教育与职业背景。]
-
-
-    在 WinPlus，Harper Gu 担任「AI 辅助软件工程」项目导师。'
-  founder: false
-  org: Apple
 - id: cathy-guo
   name: 郭琪 Cathy Guo
   initials: CG
@@ -61,39 +49,6 @@ people:
 
 
     在 WinPlus，他指导经济、政治、哲学、法律相关及其他人文社科方向的本科、硕士和博士申请，并曾担任耶鲁本科申请面试官，曾帮助学生获得哈佛、耶鲁和斯坦福录取，将研究与面试经验用于升学支持。'
-  founder: false
-- id: daniel-e-hastings
-  name: Daniel E. Hastings
-  initials: DH
-  title: 麻省理工学院 Institute Professor · 前美国空军首席科学家
-  education: 牛津大学数学学士；麻省理工学院航空航天硕士及博士
-  photo: /images/uploads/team/daniel-e-hastings.webp
-  bio: 'Daniel E. Hastings 是 MIT Institute Professor，获该校最高教师荣誉；本科毕业于牛津大学，获 MIT 硕士及博士学位。他研究航天器与空间环境、推进技术及复杂系统设计，曾任 MIT 本科教育院长、航空航天系主任、新加坡—MIT 科研联盟负责人和美国空军首席科学家。
-
-
-    他与新加坡国立大学及亚洲学生有长期教学交流。在 WinPlus 活动中，他带领学生了解航天可持续发展、系统工程与地球轨道制造，讨论技术方案如何长期运行、任务目标如何匹配资源，以及在轨生产所需的基础设施。'
-  founder: false
-- id: jeffrey-hoffman
-  name: Jeffrey A. Hoffman
-  initials: JH
-  title: 麻省理工学院航空航天工程实践教授 · 前 NASA 宇航员
-  education: 哈佛大学博士；阿默斯特学院学士；莱斯大学硕士
-  photo: /images/uploads/team/jeff.jpg
-  bio: 'Jeffrey A. Hoffman 是 MIT 航空航天工程实践教授、前 NASA 宇航员，拥有哈佛大学博士学位。他曾五次执行航天飞机任务，在太空工作超过 1,211 小时，并参与 1993 年哈勃太空望远镜首次维修。他还担任火星制氧实验 MOXIE 副首席研究员，该装置搭载于“毅力号”，验证了从火星大气提取氧气的可行性。
-
-
-    在 WinPlus 活动中，他带领学生参观 MIT 航空航天系，讲解“毅力号”探索、航天飞机载人飞行和阿波罗登月工程，结合实际任务说明科学仪器、航天器与宇航员如何协同工作，以及工程设计如何应对资源和环境限制。'
-  founder: false
-- id: steve-kelman
-  name: Steve Kelman
-  initials: SK
-  title: 哈佛肯尼迪学院 Weatherhead 公共管理荣休教授 · 前美国联邦采购政策办公室主任
-  education: 哈佛大学学士及政府学博士
-  photo: /images/uploads/team/steve-kelman.webp
-  bio: 'Steve Kelman 是哈佛肯尼迪政府学院 Weatherhead 公共管理荣休教授，在哈佛完成本科及政府学博士学习。他研究政府管理、公共政策与组织变革，曾于 1993 至 1997 年担任美国行政管理和预算局下属联邦采购政策办公室负责人，参与联邦政府管理改革，并著有《Unleashing Change》等著作。
-
-
-    在 WinPlus 活动中，他带领学生参观哈佛肯尼迪政府学院，讲解中美关系、国际关系与美国政府治理，将新闻议题与政府组织、政策决策及执行联系起来，介绍公共事务研究如何回应现实问题。'
   founder: false
 - id: damir-kozhanbayev
   name: Damir Kozhanbayev
@@ -119,18 +74,6 @@ people:
     在 WinPlus，Changfan Lin 担任「基因治疗与 AI 数据分析」项目导师。'
   founder: false
   org: 加州理工学院
-- id: yinong-liu
-  name: Yinong Liu
-  initials: YL
-  title: WinPlus AI 时尚与零售产品创新课程导师
-  education: ''
-  photo: ''
-  bio: '[请补充 Yinong Liu 的教育与职业背景。]
-
-
-    在 WinPlus，Yinong Liu 担任「奢侈品零售 AI 产品创新」项目导师。'
-  founder: false
-  org: '[所属机构]'
 - id: mike-medavoy
   name: Mike Medavoy
   initials: MM
@@ -154,17 +97,6 @@ people:
     在 WinPlus，Rachel Morgan 担任「太空望远镜任务设计」项目导师。'
   founder: false
   org: NASA 艾姆斯研究中心
-- id: anhphu-nguyen
-  name: AnhPhu Nguyen
-  initials: AN
-  title: 科技创业者 · MIRA 联合创始人
-  education: 哈佛大学
-  photo: ''
-  bio: 'AnhPhu Nguyen 是科技创业者、智能眼镜公司 MIRA 联合创始人，曾在哈佛学习 Human Augmentation，探索计算机、工程与人机交互如何拓展人类能力。他从学生时期经营手机维修业务起步，获哈佛工程学院报道，并参与发起 AR／VR 开发者社团，探索可穿戴设备与互动技术。
-
-
-    在 WinPlus，他指导计算机与人工智能方向的本科申请，带领学生深入哈佛工程学院学习参访，曾帮助学生获得哈佛和斯坦福本科录取。其经历连接设备维修、原型制作与产品开发，使学生接触软件、硬件和交互设计之间的关系。'
-  founder: false
 - id: cedric-pan
   name: 盘超 Cedric Pan
   initials: CP
@@ -176,29 +108,6 @@ people:
 
     他曾在硅谷自动驾驶公司、跨国共享出行公司和波士顿 K12 教育科技公司担任高管，早年曾在国务院发展研究中心、国家开发银行等机构工作。'
   founder: true
-- id: vania-shi
-  name: Vania Shi
-  initials: VS
-  title: Court Square Advisors 创始人
-  education: MIT Sloan 金融硕士 · 女王大学商科学士
-  photo: /images/uploads/team/vania-shi.webp
-  bio: 'Vania Shi 是Court Square Advisors 创始人，拥有 MIT Sloan 金融硕士和加拿大女王大学荣誉商科学士学位。她在咨询、运营与投资领域有十余年经历，曾任 Morrison 投资经理及 Altman Solon 经理，涉及增长战略、商业尽职调查、运营改进与资本筹措。
-
-
-    在 WinPlus，她指导商科本科，以及 MBA、金融和商业分析硕士申请，带领学生深入 MIT 商学院学习参访，曾帮助学生获得哈佛商学院、MIT Sloan 和沃顿等商学院录取，将行业经验与商学院学习及申请规划联系起来。'
-  founder: false
-- id: sijie-tian
-  name: Sijie Tian
-  initials: ST
-  title: 人工智能工程师 · Meta 工作背景
-  education: ''
-  photo: /images/uploads/team/sijie-tian.webp
-  bio: 'Sijie Tian 是拥有 Meta AI 团队背景的工程师。[请补充教育与职业背景。]
-
-
-    在 WinPlus，Sijie Tian 担任「AI 智能体从 0 到 1」项目导师。'
-  founder: false
-  org: Meta
 - id: hannah-tomio
   name: Hannah Tomio
   initials: HT
@@ -211,17 +120,6 @@ people:
     在 WinPlus，Hannah Tomio 担任「卫星星座与轨道设计」项目导师。'
   founder: false
   org: 伯尔尼大学
-- id: claire-yoo
-  name: Claire Yoo
-  initials: CY
-  title: Harvard Undergraduate OpenBio 实验室联合外联负责人
-  education: 哈佛大学整合生物学
-  photo: ''
-  bio: 'Claire Yoo 在哈佛大学攻读整合生物学本科，担任 Harvard Undergraduate OpenBio Laboratory 联合外联负责人，推动高中生和大学生接触科研。她通过哈佛 PRISE 项目进入 Jost 实验室开展微生物研究，并参与哈佛植物标本馆相关研究，关注植物化合物与环境指示等方向。
-
-
-    在 WinPlus，她指导医学兴趣、神经科学及相关生命科学方向的本科申请，带领学生深入哈佛生命科学与医学院相关环境学习参访，曾帮助学生获得哈佛和斯坦福本科录取，将校园体验、专业探索与申请支持结合起来。'
-  founder: false
 - id: yuan-yuan
   name: Yuan Yuan
   initials: YY
@@ -246,42 +144,6 @@ people:
     在 WinPlus，Terry Zhang 担任「Python 财务预测」项目导师。'
   founder: false
   org: 微软 · 谷歌
-- id: mentor-ar-accessibility
-  name: '[导师姓名]'
-  initials: ''
-  title: Meta Reality Labs 工程主管
-  education: ''
-  photo: ''
-  bio: '[请补充导师姓名、照片与职业背景。]负责「AR 眼镜无障碍软件」项目。'
-  founder: false
-  org: Meta Reality Labs
-- id: mentor-iot-devices
-  name: '[导师姓名]'
-  initials: ''
-  title: 亚马逊云服务（AWS）10 年以上经验云工程师
-  education: ''
-  photo: ''
-  bio: '[请补充导师姓名、照片与职业背景。]负责「物联网与 AI 设备开发」项目。'
-  founder: false
-  org: 亚马逊云服务（AWS）
-- id: mentor-screenwriting
-  name: '[导师姓名]'
-  initials: ''
-  title: 戛纳获奖短片导演
-  education: 西北大学编剧艺术硕士
-  photo: ''
-  bio: '[请补充导师姓名、照片与职业背景。]负责「编剧与导演」项目。'
-  founder: false
-  org: '[所属机构]'
-- id: mentor-ux-research
-  name: '[导师姓名]'
-  initials: ''
-  title: 谷歌 8 年以上用户研究主管
-  education: 斯坦福大学双硕士
-  photo: ''
-  bio: '[请补充导师姓名、照片与职业背景。]负责「短视频产品与用户体验研究」项目。'
-  founder: false
-  org: 谷歌
 note: 以上为 WinPlus 部分团队成员。头衔与机构仅说明个人的职业背景，并不代表其所在机构为 WinPlus 背书。
 cta_title: 让这样的导师指导您的孩子
 cta_text: 从一次免费规划咨询开始，我们将为您介绍最适合孩子的导师。

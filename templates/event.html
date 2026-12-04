@@ -93,7 +93,7 @@
 {% if item.arc %}
 <section class="section">
   <div class="container">
-    {{ head(_("How it unfolded") if past else _("The week at a glance"), item.arc_title, item.arc_intro) }}
+    {{ head(item.arc_eyebrow or (_("How it unfolded") if past else _("The week at a glance")), item.arc_title, item.arc_intro) }}
     {{ journey(item.arc, item.arc_unit or '') }}
   </div>
 </section>

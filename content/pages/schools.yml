@@ -19,7 +19,7 @@ benefits:
 - title: Elite mentors, under your brand
   text: Professors, scientists, alumni interviewers and industry leaders from America's top universities and companies work directly with your students, presented as your school's own program.
 - title: Outcomes that drive enrollment
-  text: 87 Ivy League and Top-30 offers and students on international conference stages. Placement results are why families choose a school, and why they stay.
+  text: Offers from the Ivy League, the US Top 30 and the UK G5, and students on international conference stages. Placement results are why families choose a school, and why they stay.
 - title: Differentiation competitors can't copy
   text: 'Research with working scientists, immersions inside leading universities and real international conferences: programs that set your school apart immediately.'
 - title: New revenue, zero operations
@@ -32,8 +32,6 @@ track_title: Our track record
 track:
 - number: 100+
   label: Students guided
-- number: '87'
-  label: Top-30 & Ivy League offers
 - number: '12+'
   label: Countries with partners
 - number: 40+

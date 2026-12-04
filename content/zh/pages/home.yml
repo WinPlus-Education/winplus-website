@@ -32,7 +32,7 @@ hero:
 results:
   eyebrow: 录取成果
   title: 在最顶尖的大学，交出亮眼成绩
-  text: WinPlus 学员获得常春藤与美国 Top 30 大学录取的比例，远高于各校整体录取率。
+  text: WinPlus 学员获得本科或研究生录取的常春藤与美国 Top 30 大学。
   stats:
   - number: 100+
     label: 自 2020 年以来指导的学生
@@ -133,9 +133,9 @@ team:
   featured:
   - cathy-guo
   - cedric-pan
-  - jeffrey-hoffman
-  - steve-kelman
+  - le-cong
   - rachel-morgan
+  - mike-medavoy
   link_text: 认识全部导师
   link: team.html
 stories:

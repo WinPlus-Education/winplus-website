@@ -1,5 +1,5 @@
 seo_title: Our Team | Harvard, MIT & Stanford Mentors and Advisors | WinPlus
-meta_description: 'Meet WinPlus founders, advisors and mentors: MIT and Harvard professors, a former NASA astronaut, NASA scientists and Ivy League alumni interviewers.'
+meta_description: 'Meet WinPlus founders, advisors and mentors: a Stanford professor, a NASA scientist, a Hollywood producer, a former Yale admissions interviewer and researchers from Harvard, MIT and Caltech.'
 eyebrow: Our Team
 title: The mentors behind every WinPlus student
 intro: Professors, scientists, alumni interviewers and industry leaders from the world's top universities and companies, working directly with our students.
@@ -28,18 +28,6 @@ people:
 
     His laboratory studies CRISPR, large gene insertion, single-cell analysis and stem-cell disease models. Projects such as CRISPR-GPT explore AI-assisted gene editing. Through WinPlus, he has led students to Stanford’s stem-cell research institute and introduced frontier research, connecting genetic changes with cellular function and disease.'
   founder: false
-- id: harper-gu
-  name: Harper Gu
-  initials: HG
-  title: Software Engineer · Apple background
-  education: ''
-  photo: ''
-  bio: 'Harper Gu is a software engineer with an Apple background. [Add education and professional background.]
-
-
-    At WinPlus, Harper mentors AI-Assisted Software Engineering.'
-  founder: false
-  org: Apple
 - id: cathy-guo
   name: Cathy Guo
   initials: CG
@@ -61,39 +49,6 @@ people:
 
 
     At WinPlus, he advises undergraduate, master’s and doctoral applicants in economics, politics, philosophy, law-related fields and other humanities and social sciences. He has also served as a Yale undergraduate admissions interviewer, and has helped students gain admission to Harvard, Yale and Stanford.'
-  founder: false
-- id: daniel-e-hastings
-  name: Daniel E. Hastings
-  initials: DH
-  title: Institute Professor, MIT · Former Chief Scientist, US Air Force
-  education: PhD, MIT · BA, University of Oxford
-  photo: /images/uploads/team/daniel-e-hastings.webp
-  bio: 'Daniel E. Hastings is an Institute Professor, MIT’s highest faculty honor, with degrees from Oxford and MIT. His research covers spacecraft environments, propulsion and complex space systems. He has served as MIT’s undergraduate dean and AeroAstro head, leader of the Singapore–MIT research alliance, and Chief Scientist of the US Air Force.
-
-
-    His teaching collaborations include the National University of Singapore and Asian students. In WinPlus sessions, he introduces space sustainability, systems engineering and manufacturing in Earth orbit, examining how missions coordinate resources, infrastructure and technical requirements over time.'
-  founder: false
-- id: jeffrey-hoffman
-  name: Jeffrey A. Hoffman
-  initials: JH
-  title: Professor of the Practice of Aerospace Engineering, MIT · Former NASA Astronaut
-  education: PhD, Harvard University · BA, Amherst College
-  photo: /images/uploads/team/jeff.jpg
-  bio: 'Jeffrey A. Hoffman is Professor of the Practice of Aerospace Engineering at MIT and a former NASA astronaut with a Harvard PhD. He flew five Space Shuttle missions, logging over 1,211 hours in space, including the first Hubble servicing mission in 1993. He also served as deputy principal investigator for MOXIE, which demonstrated oxygen production from the Martian atmosphere aboard Perseverance.
-
-
-    Through WinPlus, he has led visits to MIT AeroAstro and explained Perseverance, crewed Shuttle operations and the Apollo program. Drawing on actual missions, he shows how instruments, spacecraft and astronauts work together under scientific, environmental and resource constraints.'
-  founder: false
-- id: steve-kelman
-  name: Steve Kelman
-  initials: SK
-  title: Weatherhead Professor of Public Management, Emeritus, Harvard Kennedy School · Former Federal Procurement Policy Administrator
-  education: PhD and BA in Government, Harvard University
-  photo: /images/uploads/team/steve-kelman.webp
-  bio: 'Steve Kelman is the Weatherhead Professor of Public Management, Emeritus, at Harvard Kennedy School. He earned his undergraduate degree and PhD in Government at Harvard. His research examines public management, policy and organizational change. From 1993 to 1997, he led the Office of Federal Procurement Policy within the US Office of Management and Budget. His books include Unleashing Change.
-
-
-    Through WinPlus, he has led visits to Harvard Kennedy School and discussed US–China relations, international affairs and American governance, connecting current events with how governments organize, decide and implement policy.'
   founder: false
 - id: damir-kozhanbayev
   name: Damir Kozhanbayev
@@ -119,18 +74,6 @@ people:
     At WinPlus, Changfan mentors Gene Therapy & AI Data Analysis.'
   founder: false
   org: Caltech
-- id: yinong-liu
-  name: Yinong Liu
-  initials: YL
-  title: WinPlus Mentor, AI Product Innovation for Fashion and Retail
-  education: ''
-  photo: ''
-  bio: '[Add Yinong Liu''s education and professional background.]
-
-
-    At WinPlus, Yinong mentors AI Product Innovation for Luxury Retail.'
-  founder: false
-  org: '[Affiliation]'
 - id: mike-medavoy
   name: Mike Medavoy
   initials: MM
@@ -154,17 +97,6 @@ people:
     At WinPlus, Rachel mentors Space Telescope Mission Design.'
   founder: false
   org: NASA Ames Research Center
-- id: anhphu-nguyen
-  name: AnhPhu Nguyen
-  initials: AN
-  title: Technology Entrepreneur · Co-Founder, MIRA
-  education: Harvard University
-  photo: ''
-  bio: 'AnhPhu Nguyen is a technology entrepreneur and co-founder of smart-glasses company MIRA. He studied Human Augmentation at Harvard, connecting computing, engineering and human–computer interaction. His early phone-repair business was featured by Harvard’s engineering school, and he helped establish an AR/VR developers’ club to explore wearables and interactive technology.
-
-
-    At WinPlus, he advises undergraduate applicants in computer science and AI, leads learning visits to Harvard’s engineering school and has helped students gain undergraduate admission to Harvard and Stanford. His experience links device repair and prototyping with user needs and product development.'
-  founder: false
 - id: cedric-pan
   name: Cedric Pan
   initials: CP
@@ -176,29 +108,6 @@ people:
 
     He has held executive roles at a Silicon Valley autonomous-driving company, a multinational ride-sharing company and a Boston K-12 education technology company, and earlier worked with the Development Research Center of the State Council and China Development Bank.'
   founder: true
-- id: vania-shi
-  name: Vania Shi
-  initials: VS
-  title: Founder, Court Square Advisors
-  education: Master of Finance, MIT Sloan · BCom, Queen's University
-  photo: /images/uploads/team/vania-shi.webp
-  bio: 'Vania Shi founded Court Square Advisors, a New York strategy and operations advisory firm. She holds a Master of Finance from MIT Sloan and an Honours Bachelor of Commerce from Queen’s University. Her decade-plus experience includes Morrison and Altman Solon, covering growth strategy, commercial due diligence, operational improvement and capital formation.
-
-
-    At WinPlus, she advises undergraduate business applicants and candidates for MBA, finance and business-analytics master’s programs. She has led visits to MIT Sloan and helped applicants gain admission to Harvard Business School, MIT Sloan and Wharton.'
-  founder: false
-- id: sijie-tian
-  name: Sijie Tian
-  initials: ST
-  title: AI Engineer · Meta background
-  education: ''
-  photo: /images/uploads/team/sijie-tian.webp
-  bio: 'Sijie Tian is an engineer with a background on Meta''s AI teams. [Add education and professional background.]
-
-
-    At WinPlus, Sijie mentors AI Agents from 0 to 1.'
-  founder: false
-  org: Meta
 - id: hannah-tomio
   name: Hannah Tomio
   initials: HT
@@ -211,17 +120,6 @@ people:
     At WinPlus, Hannah mentors Satellite Constellation & Orbit Design.'
   founder: false
   org: University of Bern
-- id: claire-yoo
-  name: Claire Yoo
-  initials: CY
-  title: Co-Director of Engagement, Harvard Undergraduate OpenBio Laboratory
-  education: Integrative Biology, Harvard University
-  photo: ''
-  bio: 'Claire Yoo is a Harvard integrative biology undergraduate and Co-Director of Engagement at Harvard Undergraduate OpenBio Laboratory. Through Harvard’s PRISE program, she joined the Jost Lab for microbiology research. She has also participated in botanical research associated with the Harvard University Herbaria and scientific outreach to younger students.
-
-
-    At WinPlus, she advises undergraduate applicants interested in medicine, neuroscience and related life sciences. She has led learning visits connected with Harvard’s life-science and medical-school environments and helped students gain undergraduate admission to Harvard and Stanford.'
-  founder: false
 - id: yuan-yuan
   name: Yuan Yuan
   initials: YY
@@ -246,42 +144,6 @@ people:
     At WinPlus, Terry mentors Financial Forecasting with Python.'
   founder: false
   org: Microsoft · Google
-- id: mentor-ar-accessibility
-  name: '[Mentor name]'
-  initials: ''
-  title: Engineering Lead, Meta Reality Labs
-  education: ''
-  photo: ''
-  bio: '[Add mentor name, photo and professional background.] This mentor leads AR Glasses Accessibility Software.'
-  founder: false
-  org: Meta Reality Labs
-- id: mentor-iot-devices
-  name: '[Mentor name]'
-  initials: ''
-  title: Cloud Engineer, 10+ years at Amazon Web Services
-  education: ''
-  photo: ''
-  bio: '[Add mentor name, photo and professional background.] This mentor leads IoT & AI Device Development.'
-  founder: false
-  org: Amazon Web Services
-- id: mentor-screenwriting
-  name: '[Mentor name]'
-  initials: ''
-  title: Cannes award-winning short-film director
-  education: MFA in Screenwriting, Northwestern University
-  photo: ''
-  bio: '[Add mentor name, photo and professional background.] This mentor leads Screenwriting & Directing.'
-  founder: false
-  org: '[Affiliation]'
-- id: mentor-ux-research
-  name: '[Mentor name]'
-  initials: ''
-  title: User Research Lead, 8+ years at Google
-  education: Dual master's degrees, Stanford University
-  photo: ''
-  bio: '[Add mentor name, photo and professional background.] This mentor leads Product & UX Research for Short Video.'
-  founder: false
-  org: Google
 note: Selected members of the WinPlus team. Titles and affiliations describe each person's professional background and do not imply that their institution endorses WinPlus.
 cta_title: Work with mentors like these
 cta_text: Start with a free strategy session and we will introduce the mentors best placed to guide you.

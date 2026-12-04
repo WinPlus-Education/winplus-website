@@ -60,6 +60,10 @@ numbers:
   label: 个国家有合作伙伴
 leaders_title: 核心团队
 leaders_link_text: 认识全部导师
+# Team members shown next to the founders (ids from content/pages/team.yml)
+leaders:
+- le-cong
+- mike-medavoy
 schools_title: 学校与教育机构合作
 schools_text: WinPlus 与中国、美国、新加坡等地的学校和教育机构合作，根据合作需要，以合作机构或 WinPlus 的品牌开展导师课程、科研与国际项目。
 schools_link_text: 合作洽谈

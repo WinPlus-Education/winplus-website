@@ -1,8 +1,7 @@
 title: 人工智能：通往教育公平的桥梁——日内瓦研讨会
 card_title: 人工智能与教育公平 · 日内瓦
-date_tba: true
-time_label: 日期待公布
-card_date: 日期待定
+date: '2026-11-14T09:00:00'
+time_label: 2026年11月14日
 type: 演讲活动
 category: speaking
 location: 瑞士 日内瓦
@@ -11,17 +10,15 @@ partner: Educators Without Borders International（无国界教育者国际组�
 partner_label: 主办方
 image: /images/uploads/campus/geneva-conference-room.webp
 image_alt: 日内瓦万国宫的会议厅
-summary: WinPlus 联合创始人郭琪将与政策制定者、研究者和非政府组织负责人齐聚日内瓦，探讨人工智能如何为欠发达地区拓宽受教育机会。
-statement: 人工智能能否弥合而不是扩大教育鸿沟？WinPlus 在日内瓦加入这场对话。
+summary: WinPlus 联合创始人郭琪与政策制定者、研究者和非政府组织负责人齐聚日内瓦，探讨人工智能如何为欠发达地区拓宽受教育机会。
+statement: 人工智能能否弥合而不是扩大教育鸿沟？WinPlus 在日内瓦加入了这场对话。
 details: '全球有超过 2.5 亿儿童失学，而每一轮新技术浪潮都可能进一步拉大南北之间的差距。在明确的伦理标准下审慎运用，人工智能可以通过自主学习、机器翻译、数字素养与远程教育，帮助偏远地区、冲突地区和受灾地区缩小这一差距。
 
 
-  本次研讨会由 Educators Without Borders International 主办，汇聚来自欧洲的企业高管、国际非政府组织、政策制定者与顶尖研究者，以及来自欠发达社区的教育工作者，共同形成切实可行的愿景与行动建议，涵盖低成本联网、教师培训与可持续资金等议题。
+  本次研讨会由 Educators Without Borders International 主办，汇聚来自欧洲的企业高管、国际非政府组织、政策制定者与顶尖研究者，以及来自欠发达社区的教育工作者，共同探讨切实可行的愿景与行动建议，涵盖低成本联网、教师培训与可持续资金等议题。
 
 
-  WinPlus 联合创始人**郭琪**将主持开幕环节“人工智能与教育公平”专题讨论，并在“先锋实践与应用模式”环节发言，分享 WinPlus 连接学生与导师、开展跨国真实场景学习的经验。'
-hero_button: 认识郭琪
-cta_link: team.html#cathy-guo
+  WinPlus 联合创始人**郭琪**主持了开幕环节“人工智能与教育公平”专题讨论，并在“先锋实践与应用模式”环节发言，分享 WinPlus 连接学生与导师、开展跨国真实场景学习的经验。'
 facts:
 - number: 2.5 亿+
   label: 全球失学儿童（主办方引用数据）
@@ -37,7 +34,7 @@ highlights:
   text: 在第二场中，她与其他嘉宾一起介绍人工智能赋能学习的先锋实践与可推广的应用模式。
 - title: 全球对话
   text: 由 Ali Alnuaimi 博士阁下致开幕辞，来自欧洲、亚洲、非洲等地的研究者、非政府组织负责人与教育工作者共同参与。
-arc_title: 议程一览
+arc_title: 研讨会议程
 arc:
 - label: 开幕
   title: 开幕致辞
@@ -54,10 +51,6 @@ arc:
 - label: 第四场
   title: 教师与机构
   text: 帮助资源有限地区的教师负责任地使用人工智能。
-no_inquire: true
-cta_title: 认识 WinPlus 背后的团队。
-cta_text: 郭琪在哈佛广场联合创立 WinPlus。她毕业于哈佛大学肯尼迪学院，曾任职于联合国妇女署，长期致力于推动中东、欧洲、非洲与亚洲的国际教育。
-cta_button: 认识我们的团队
 gallery: []
 testimonials: []
 seo_title: 人工智能：通往教育公平的桥梁——日内瓦研讨会 | WinPlus 欧歌学院

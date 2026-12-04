@@ -87,7 +87,7 @@
 
 {# M4 Stat band #}
 {% macro stats(items, note="") -%}
-<dl class="stats">
+<dl class="stats{% if items | length < 4 %} stats-{{ items | length }}{% endif %}">
   {% for s in items %}<div{% if '[' in (s.number | string) %} class="is-placeholder"{% endif %}><dt>{{ s.label }}</dt><dd>{{ s.number }}</dd></div>{% endfor %}
 </dl>
 {% if note %}<p class="notice">{{ note }}</p>{% endif %}

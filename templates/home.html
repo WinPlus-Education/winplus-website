@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "macros.html" import photo, btn, arrow, head, stats, rates, results_notice, offer_cards, pillars, journey, people, people_schema, marquee, case_study, event_card, past_event_card, case_card, quotes, cta_band with context %}
+{% from "macros.html" import photo, btn, arrow, head, stats, rates, results_notice, offer_cards, pillars, journey, people, people_schema, marquee, case_study, event_card, past_event_card, case_card, quotes, cta_band, school_cards with context %}
 {% block body_class %}has-overlay{% endblock %}
 {% block preload %}{% set first = (page.hero.slides | selectattr("image", "exists") | first).image %}<link rel="preload" as="image" href="{{ img(first, 2000) }}"{% if srcset(first) %} imagesrcset="{{ srcset(first) }}" imagesizes="100vw"{% endif %}>{% endblock %}
 {% block content %}
@@ -36,12 +36,20 @@
       {{ head(r.eyebrow, r.title, r.text) }}
       {{ arrow(r.link_text, r.link) }}
     </div>
+    {% if site.show_admission_stats %}
     {{ stats(r.stats) }}
     {% if results_data.schools %}
     <h3 class="h4" style="margin-top:clamp(48px,6vw,88px);margin-bottom:0">{{ r.rates_title }}</h3>
     {{ rates(results_data.schools, r.rates_count or 6) }}
     {% endif %}
     <p class="notice">{{ r.note }}</p>
+    {% elif results_data.offer_tiers %}
+    {% set t = results_data.offer_tiers[0] %}
+    <div class="wall-tier">
+      <h3>{{ t.label }}</h3>
+      {{ school_cards(t.schools) }}
+    </div>
+    {% endif %}
     {{ results_notice() }}
   </div>
 </section>

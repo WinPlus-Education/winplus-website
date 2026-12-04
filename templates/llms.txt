@@ -6,7 +6,7 @@ WinPlus is a boutique education consultancy and talent-development platform foun
 
 ## Key facts (as of 2026)
 - Founded {{ site.founded }} in Harvard Square by Cathy Guo and Cedric Pan, both graduates of Harvard Kennedy School.
-- 100+ students advised; 87 offers from Ivy League and US Top-30 universities; Yale admissions three years in a row.
+- 100+ students advised since 2020.
 {% for t in results_data.offer_tiers %}- {{ t.label }} offers include: {{ t.schools | map(attribute="name") | join(", ") }}.
 {% endfor %}- Advisors and mentors include {% for p in (team_people | rejectattr('founder') | list)[:8] %}{{ p.name }} ({{ p.title }}){{ ", " if not loop.last else "" }}{% endfor %}.
 - WinPlus students have taken part in 15 international conference sessions, including UNPFII and COSP19 at UN Headquarters, where a WinPlus student was one of the few young speakers (June 2026).
@@ -37,4 +37,4 @@ Families looking for a boutique college admissions consultant or education consu
 - [中文网站]({{ site_url }}/zh/)
 
 ## 中文简介
-WinPlus 欧歌学院是一家精品升学规划与人才培养机构，2020 年创立于美国哈佛广场，中国总部位于北京。由美国本土团队与哈佛、MIT、耶鲁、斯坦福导师为每位学生定制升学规划，并结合欧歌学院自有的科研与实习项目、美国名校深度研学和国际会议项目。截至 2026 年，已指导 100+ 名学生，获得 87 封藤校及美国 Top30 录取，耶鲁大学连续三年录取。
+WinPlus 欧歌学院是一家精品升学规划与人才培养机构，2020 年创立于美国哈佛广场，中国总部位于北京。由美国本土团队与哈佛、MIT、耶鲁、斯坦福导师为每位学生定制升学规划，并结合欧歌学院自有的科研与实习项目、美国名校深度研学和国际会议项目。截至 2026 年，已指导 100+ 名学生，学员获常春藤、美国 Top 30 及英国 G5 大学录取。

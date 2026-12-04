@@ -63,6 +63,10 @@ numbers:
   label: Countries with partners
 leaders_title: Leadership
 leaders_link_text: Meet the full team
+# Team members shown next to the founders (ids from content/pages/team.yml)
+leaders:
+- le-cong
+- mike-medavoy
 schools_title: For schools and education partners
 schools_text: WinPlus partners with schools and education organizations in China, the US, Singapore and beyond to bring mentors, research and global programs to their students, under your brand or ours.
 schools_link_text: Partner with us

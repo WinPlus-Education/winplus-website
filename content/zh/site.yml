@@ -144,7 +144,6 @@ legal_links:
   - { label: 隐私政策, link: privacy.html }
   - { label: 网站使用条款, link: terms.html }
   - { label: 免责声明, link: disclaimer.html }
-  - { label: 无障碍声明, link: accessibility.html }
 
 
 consent:

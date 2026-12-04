@@ -155,7 +155,6 @@ legal_links:
   - { label: Privacy Policy, link: privacy.html }
   - { label: Terms of Use, link: terms.html }
   - { label: Disclaimer, link: disclaimer.html }
-  - { label: Accessibility, link: accessibility.html }
 
 
 # Form notices and consents (legal Part 6 §4–§9). Version is saved with every submission.

@@ -14,7 +14,7 @@ The WinPlus company website, built from the June 2026 mockup. Content is kept se
 | `content/experiences/*.yml` | Campus Immersion and Global Leadership Conferences |
 | `content/events/*.yml` | Events. Past/upcoming is automatic from the date (`end_date` optional); past events can have a `gallery` and `testimonials` |
 | `content/posts/*.md` | Insights articles |
-| `content/legal/*.md` | Privacy, Terms of Use, Terms of Service, Cookie Policy, Disclaimer, Accessibility (drafts under legal review) |
+| `content/legal/*.md` | Privacy Policy, Terms of Use, Disclaimer |
 | `content/zh/` | The Chinese site, same structure |
 | `static/images/uploads/` | Photos and logos (`campus/` = home hero slides, `photos/` = WinPlus program photos) |
 | `templates/macros.html` | The shared design modules every page is built from |

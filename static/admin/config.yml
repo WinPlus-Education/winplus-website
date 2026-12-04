@@ -3020,39 +3020,6 @@ collections:
 - name: legal
   label: Legal pages
   files:
-  - name: accessibility
-    label: Accessibility
-    file: content/legal/accessibility.md
-    fields:
-    - name: title
-      label: Title
-      required: false
-      widget: string
-    - name: seo_title
-      label: 'SEO: browser tab & Google title'
-      required: false
-      widget: string
-    - name: meta_description
-      label: 'SEO: Google description (about 150 characters)'
-      required: false
-      widget: text
-    - name: effective
-      label: Effective
-      required: false
-      widget: string
-    - name: updated_label
-      label: Updated label
-      required: false
-      widget: string
-    - name: updated
-      label: Updated
-      required: false
-      widget: datetime
-      format: YYYY-MM-DD
-    - name: body
-      label: Text
-      required: false
-      widget: markdown
   - name: disclaimer
     label: Disclaimer
     file: content/legal/disclaimer.md
@@ -6154,39 +6121,6 @@ collections:
 - name: zh-legal
   label: 中文 · Legal pages
   files:
-  - name: accessibility
-    label: Accessibility
-    file: content/zh/legal/accessibility.md
-    fields:
-    - name: title
-      label: Title
-      required: false
-      widget: string
-    - name: seo_title
-      label: 'SEO: browser tab & Google title'
-      required: false
-      widget: string
-    - name: meta_description
-      label: 'SEO: Google description (about 150 characters)'
-      required: false
-      widget: text
-    - name: effective
-      label: Effective
-      required: false
-      widget: string
-    - name: updated_label
-      label: Updated label
-      required: false
-      widget: string
-    - name: updated
-      label: Updated
-      required: false
-      widget: datetime
-      format: YYYY-MM-DD
-    - name: body
-      label: Text
-      required: false
-      widget: markdown
   - name: disclaimer
     label: Disclaimer
     file: content/zh/legal/disclaimer.md

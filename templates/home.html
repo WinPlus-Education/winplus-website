@@ -44,7 +44,7 @@
     {% endif %}
     <p class="notice">{{ r.note }}</p>
     {% elif results_data.offer_tiers %}
-    {% for t in results_data.offer_tiers %}{% if loop.first or loop.last %}
+    {% for t in results_data.offer_tiers %}{% if t.home is not defined or t.home %}
     <div class="wall-tier">
       <h3>{{ t.label }}</h3>
       {{ school_cards(t.schools) }}

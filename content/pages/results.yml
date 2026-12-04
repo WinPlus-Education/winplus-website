@@ -68,7 +68,7 @@ schools:
 footnote: '* Based on WinPlus-counseled students, Class of [YEAR]. General admit rates from each university''s published data. [Add methodology.]'
 offers_eyebrow: Where our students aim
 offers_title: The universities our students set their sights on
-offers_intro: The Ivy League and US Top 30, the US Top 50 and the UK's G5 are the universities WinPlus students most often target. Our students have earned undergraduate and graduate offers in every group; read their stories below.
+offers_intro: The Ivy League and US Top 30, the US Top 50, the UK's G5 and leading universities in Australia, Hong Kong and Singapore are the universities WinPlus students most often target. Our students have earned undergraduate and graduate offers in every group; read their stories below.
 offer_tiers:
 - label: Ivy League & US Top 30
   schools:
@@ -145,6 +145,7 @@ offer_tiers:
     logo: /images/uploads/universities/ucsd.png
     note: ''
 - label: US Top 50 (31–50)
+  home: false
   schools:
   - name: Boston College
     logo: /images/uploads/universities/boston-college.png
@@ -216,6 +217,17 @@ offer_tiers:
     note: ''
   - name: London School of Economics (LSE)
     logo: /images/uploads/universities/lse.png
+    note: ''
+- label: Australia, Hong Kong & Singapore
+  schools:
+  - name: The University of Hong Kong (HKU)
+    logo: /images/uploads/universities/hku.png
+    note: ''
+  - name: Hong Kong University of Science and Technology (HKUST)
+    logo: /images/uploads/universities/hkust.png
+    note: ''
+  - name: Nanyang Technological University (NTU Singapore)
+    logo: /images/uploads/universities/ntu.png
     note: ''
 offers_note: Universities WinPlus students most often apply to. Logos are shown for identification only and do not mean that every university shown has admitted a WinPlus student, or any affiliation with WinPlus. US categories follow the U.S. News & World Report 2027 Best National Universities ranking.
 cases_title: Selected case studies and student stories

@@ -1870,6 +1870,11 @@ collections:
         label: Label
         required: false
         widget: string
+      - name: home
+        label: Show on home page
+        required: false
+        widget: boolean
+        default: true
       - name: schools
         label: Schools
         required: false
@@ -5092,6 +5097,11 @@ collections:
         label: Label
         required: false
         widget: string
+      - name: home
+        label: Show on home page
+        required: false
+        widget: boolean
+        default: true
       - name: schools
         label: Schools
         required: false

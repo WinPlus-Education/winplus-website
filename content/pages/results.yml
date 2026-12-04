@@ -84,6 +84,9 @@ offer_tiers:
   - name: Yale University
     logo: /images/uploads/universities/yale.png
     note: ''
+  - name: California Institute of Technology
+    logo: /images/uploads/logos/caltech.png
+    note: ''
   - name: Stanford University
     logo: /images/uploads/logos/stanford.png
     note: ''
@@ -95,6 +98,9 @@ offer_tiers:
     note: ''
   - name: Johns Hopkins University
     logo: /images/uploads/universities/johns-hopkins.png
+    note: ''
+  - name: Northwestern University
+    logo: /images/uploads/universities/northwestern.png
     note: ''
   - name: University of Chicago
     logo: /images/uploads/universities/uchicago.png
@@ -111,8 +117,14 @@ offer_tiers:
   - name: Cornell University
     logo: /images/uploads/logos/cornell.png
     note: ''
+  - name: Vanderbilt University
+    logo: ''
+    note: ''
   - name: Brown University
     logo: /images/uploads/universities/brown.png
+    note: ''
+  - name: Rice University
+    logo: ''
     note: ''
   - name: Washington University in St. Louis
     logo: /images/uploads/universities/washu.png
@@ -125,6 +137,12 @@ offer_tiers:
     note: ''
   - name: University of Notre Dame
     logo: /images/uploads/universities/notre-dame.png
+    note: ''
+  - name: Emory University
+    logo: ''
+    note: ''
+  - name: Georgetown University
+    logo: ''
     note: ''
   - name: University of Michigan
     logo: /images/uploads/universities/michigan.png
@@ -177,8 +195,17 @@ offer_tiers:
   - name: University of Wisconsin–Madison
     logo: /images/uploads/universities/wisconsin.png
     note: ''
+  - name: Wake Forest University
+    logo: ''
+    note: ''
   - name: Northeastern University
     logo: /images/uploads/universities/northeastern.png
+    note: ''
+  - name: Villanova University
+    logo: ''
+    note: ''
+  - name: Case Western Reserve University
+    logo: ''
     note: ''
   - name: Lehigh University
     logo: /images/uploads/universities/lehigh.png

@@ -84,6 +84,9 @@ offer_tiers:
   - name: 耶鲁大学
     logo: /images/uploads/universities/yale.png
     note: ''
+  - name: 加州理工学院
+    logo: /images/uploads/logos/caltech.png
+    note: ''
   - name: 斯坦福大学
     logo: /images/uploads/logos/stanford.png
     note: ''
@@ -95,6 +98,9 @@ offer_tiers:
     note: ''
   - name: 约翰霍普金斯大学
     logo: /images/uploads/universities/johns-hopkins.png
+    note: ''
+  - name: 西北大学
+    logo: /images/uploads/universities/northwestern.png
     note: ''
   - name: 芝加哥大学
     logo: /images/uploads/universities/uchicago.png
@@ -111,8 +117,14 @@ offer_tiers:
   - name: 康奈尔大学
     logo: /images/uploads/logos/cornell.png
     note: ''
+  - name: 范德堡大学
+    logo: ''
+    note: ''
   - name: 布朗大学
     logo: /images/uploads/universities/brown.png
+    note: ''
+  - name: 莱斯大学
+    logo: ''
     note: ''
   - name: 圣路易斯华盛顿大学
     logo: /images/uploads/universities/washu.png
@@ -125,6 +137,12 @@ offer_tiers:
     note: ''
   - name: 圣母大学
     logo: /images/uploads/universities/notre-dame.png
+    note: ''
+  - name: 埃默里大学
+    logo: ''
+    note: ''
+  - name: 乔治城大学
+    logo: ''
     note: ''
   - name: 密歇根大学安娜堡分校
     logo: /images/uploads/universities/michigan.png
@@ -177,8 +195,17 @@ offer_tiers:
   - name: 威斯康星大学麦迪逊分校
     logo: /images/uploads/universities/wisconsin.png
     note: ''
+  - name: 维克森林大学
+    logo: ''
+    note: ''
   - name: 东北大学
     logo: /images/uploads/universities/northeastern.png
+    note: ''
+  - name: 维拉诺瓦大学
+    logo: ''
+    note: ''
+  - name: 凯斯西储大学
+    logo: ''
     note: ''
   - name: 理海大学
     logo: /images/uploads/universities/lehigh.png

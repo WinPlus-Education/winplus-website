@@ -15,7 +15,7 @@
   content exists. When an event ends: add gallery photos, switch the copy to past tense, done.
 #}
 {% set past = item.is_past %}
-{% set inquire = item.inquire_link or ("contact.html?interest=" ~ (_("Global Experiences") | urlencode) ~ "&program=" ~ (item.title | urlencode)) %}
+{% set inquire = "#inquire" if item.inquire_contact else item.inquire_link or ("contact.html?interest=" ~ (_("Global Experiences") | urlencode) ~ "&program=" ~ (item.title | urlencode)) %}
 {# Gallery: every photo once. Skip the hero and any photo already shown in the highlight cards above. #}
 {% set used = [item.image] + ((item.highlights or []) | map(attribute="image") | select | list) %}
 {% set shots = (item.gallery or []) | rejectattr("image", "in", used) | list %}
@@ -171,5 +171,37 @@
 {% else %}
 {{ cta_band(item.cta_title or _("Join the delegation."), item.cta_text or _("Places are limited. Send us an inquiry and a WinPlus advisor will share the full program, eligibility and next steps."), _("Inquire"), inquire, item.image, _("Explore the program"), prog) }}
 {% endif %}
+{% endif %}
+{# Inquire pop-up: events with inquire_contact: true reach us by email, WeChat or RedNote instead of the contact form #}
+{% if item.inquire_contact and not past %}
+{% set rednote = (site.social | selectattr("platform", "equalto", "xiaohongshu") | list | first) %}
+<div id="inquire" class="wechat-modal inq-modal" role="dialog" aria-modal="true" aria-labelledby="inq-title" hidden>
+  <a class="wm-backdrop" href="#" data-wm-close aria-label="{{ _('Close') }}"></a>
+  <div class="wm-panel">
+    <button type="button" class="wm-close" data-wm-close aria-label="{{ _('Close') }}">×</button>
+    <p class="eyebrow">{{ _("Inquire") }}</p>
+    <h2 id="inq-title">{{ item.card_title or item.title }}</h2>
+    {% if item.inquire_note %}<p class="inq-note">{{ item.inquire_note }}</p>{% endif %}
+    <div class="inq-block">
+      <p class="inq-label">{{ _("Email") }}</p>
+      <p class="inq-email">{{ site.email }}</p>
+      <div class="inq-actions">
+        <a class="btn btn-primary btn-sm" href="mailto:{{ site.email }}?subject={{ (item.card_title or item.title) | urlencode }}">{{ _("Email us") }}</a>
+        <button type="button" class="btn btn-outline btn-sm" data-copy="{{ site.email }}" data-copied="{{ _('Copied') }}">{{ _("Copy email") }}</button>
+      </div>
+    </div>
+    <div class="inq-block">
+      <p class="inq-label">{{ _("WeChat") }}</p>
+      {% if site.wechat_qr %}<img src="{{ img(site.wechat_qr, 480) }}" width="160" height="154" alt="{{ _('WeChat QR code') }}" loading="lazy">{% endif %}
+      <p>{{ _("Scan the code in WeChat to message us.") }}</p>
+    </div>
+    {% if rednote and rednote.url %}
+    <div class="inq-block">
+      <p class="inq-label">{{ _("RedNote") }}</p>
+      <a class="btn btn-outline btn-sm" href="{{ rednote.url }}" target="_blank" rel="noopener">{{ _("Message us on RedNote") }} <span class="arr" aria-hidden="true">→</span></a>
+    </div>
+    {% endif %}
+  </div>
+</div>
 {% endif %}
 {% endblock %}

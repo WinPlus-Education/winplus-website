@@ -1244,3 +1244,14 @@ legend { font-size: .8rem; font-weight: 600; letter-spacing: .06em; text-transfo
 .site-footer .form-success p { margin: 0; max-width: none; color: rgba(255, 255, 255, .72); font-size: .9rem; }
 .site-footer .form-success .form-success-title { color: var(--white); font-size: 1.2rem; margin-bottom: .25rem; white-space: normal; }
 .form-success p:lang(zh) { word-break: keep-all; overflow-wrap: anywhere; }
+
+/* Inquire pop-up (event pages) */
+.inq-modal .wm-panel { width: min(420px, 100%); max-height: calc(100vh - 32px); overflow-y: auto; padding: 2.25rem 2rem 1.75rem; }
+.inq-modal h2 { font-size: 1.55rem; margin-bottom: .6rem; }
+.inq-note { margin-bottom: 1.25rem !important; }
+.inq-block { border-top: 1px solid var(--line); padding: 1.1rem 0 .2rem; }
+.inq-label { font-size: .72rem !important; letter-spacing: .14em; text-transform: uppercase; color: var(--gold, var(--mute)) !important; margin-bottom: .5rem !important; }
+.inq-email { font-size: 1.05rem !important; color: var(--ink) !important; margin-bottom: .75rem !important; }
+.inq-actions { display: flex; gap: .5rem; justify-content: center; flex-wrap: wrap; }
+.inq-modal .wm-panel img { width: 160px; margin-bottom: .6rem; }
+.inq-modal[hidden]:target { display: flex; }

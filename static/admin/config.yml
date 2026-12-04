@@ -2916,6 +2916,14 @@ collections:
     label: Inquire link (optional, e.g. mailto:)
     required: false
     widget: string
+  - name: inquire_contact
+    label: Inquire opens email / WeChat / RedNote pop-up (instead of the contact form)
+    required: false
+    widget: boolean
+  - name: inquire_note
+    label: Inquire pop-up note (e.g. application deadline)
+    required: false
+    widget: text
   - name: no_inquire
     label: No inquire
     required: false
@@ -6130,6 +6138,14 @@ collections:
     label: Inquire link (optional, e.g. mailto:)
     required: false
     widget: string
+  - name: inquire_contact
+    label: Inquire opens email / WeChat / RedNote pop-up (instead of the contact form)
+    required: false
+    widget: boolean
+  - name: inquire_note
+    label: Inquire pop-up note (e.g. application deadline)
+    required: false
+    widget: text
   - name: no_inquire
     label: No inquire
     required: false

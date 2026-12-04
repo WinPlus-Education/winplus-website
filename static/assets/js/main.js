@@ -193,6 +193,25 @@
     Array.prototype.forEach.call(wpop.querySelectorAll("[data-wm-close]"), function (el) { el.addEventListener("click", wClose); });
   }
 
+  // ---------- Inquire pop-up (events with inquire_contact) ----------
+  var ipop = $("#inquire");
+  if (ipop) {
+    var opener = null;
+    var iKey = function (e) { if (e.key === "Escape") iClose(e); };
+    var iClose = function (e) { if (e && e.preventDefault) e.preventDefault(); ipop.hidden = true; document.removeEventListener("keydown", iKey); if (location.hash === "#inquire") history.replaceState(null, "", location.pathname + location.search); if (opener) opener.focus(); };
+    var iOpen = function (e) { if (e) { e.preventDefault(); opener = e.currentTarget; } ipop.hidden = false; document.addEventListener("keydown", iKey); var c = ipop.querySelector(".wm-close"); if (c) c.focus(); };
+    Array.prototype.forEach.call(document.querySelectorAll('a[href="#inquire"]'), function (a) { a.addEventListener("click", iOpen); });
+    Array.prototype.forEach.call(ipop.querySelectorAll("[data-wm-close]"), function (el) { el.addEventListener("click", iClose); });
+    Array.prototype.forEach.call(ipop.querySelectorAll("[data-copy]"), function (b) {
+      b.addEventListener("click", function () {
+        var t = b.getAttribute("data-copy"), label = b.textContent;
+        var done = function () { b.textContent = b.getAttribute("data-copied"); setTimeout(function () { b.textContent = label; }, 2000); };
+        if (navigator.clipboard) navigator.clipboard.writeText(t).then(done, function () {}); else { var x = document.createElement("textarea"); x.value = t; document.body.appendChild(x); x.select(); try { document.execCommand("copy"); done(); } catch (er) {} document.body.removeChild(x); }
+      });
+    });
+    if (location.hash === "#inquire") iOpen();
+  }
+
   // ---------- Cookie consent (legal Part 6 §3): analytics load only after consent ----------
   var KEY = "wp_cookie_consent_v1";
   var banner = $("[data-cookie]"), prefs = $("[data-cookie-prefs]"), box = $("[data-cookie-analytics]");

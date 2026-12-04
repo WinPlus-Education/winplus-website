@@ -9,9 +9,9 @@ updated: '2026-12-04'
 
 These Website Terms of Use (“Terms of Use”) govern your access to and use of the website at https://www.winplus.org, including its content, white papers, forms, and online purchasing functions (the “Website”), operated by WinPlus Education and Technology Inc. (“WinPlus,” “we,” “us,” or “our”). By accessing or using the Website, you agree to these Terms of Use and acknowledge our Privacy Policy. If you do not agree, do not use the Website.
 
-## 1. Relationship to the Terms of Service
+## 1. Relationship to Program Terms
 
-Enrollment in and purchase of any WinPlus program or service (a “Program”) are governed by the WinPlus Terms of Service and any applicable program-specific service agreement (together, the “Program Terms”), which you must accept before completing a purchase. If these Terms of Use conflict with the Program Terms with respect to a Program, the Program Terms control.
+Enrollment in and purchase of any WinPlus program or service (a “Program”) are governed by the written enrollment or service agreement for that Program (the “Program Terms”), which you must accept before enrolling or making payment. If these Terms of Use conflict with the Program Terms with respect to a Program, the Program Terms control.
 
 ## 2. Eligibility and Use by Minors
 
@@ -33,7 +33,7 @@ Payments are processed by a third-party payment processor, whose terms and priva
 
 ### 3.4 Cancellations and Refunds
 
-Cancellations and refunds are governed by Section 4 of the Terms of Service or the applicable program-specific service agreement, which provide a seven (7) day cooling-off period. Consumers in the European Economic Area and the United Kingdom have the extended withdrawal right described in Section 3.6. Approved refunds are issued to the original payment method.
+Cancellations and refunds are governed by the applicable Program Terms, which provide a seven (7) day cooling-off period. Consumers in the European Economic Area and the United Kingdom have the extended withdrawal right described in Section 3.6. Approved refunds are issued to the original payment method.
 
 ### 3.5 Payment Disputes
 

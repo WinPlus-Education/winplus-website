@@ -1,16 +1,106 @@
 order: 6
-title: Australia, Hong Kong & Singapore Admissions
-short_title: Australia, Hong Kong & Singapore
-interest: Australia, Hong Kong & Singapore Admissions
+title: AUS, HK, SG Admissions
+short_title: AUS, HK, SG
+interest: AUS, HK, SG Admissions
 seo_title: 'Australia, Hong Kong & Singapore University Admissions | WinPlus'
 meta_description: 'Admissions counseling for leading universities in Australia, Hong Kong and Singapore: HKU, HKUST, CUHK, NUS, NTU, Melbourne, Sydney and ANU, for undergraduate and one-year master''s degrees.'
 summary: Undergraduate and graduate applications to leading universities in Australia, Hong Kong and Singapore, often alongside US or UK applications.
-eyebrow: Australia, Hong Kong & Singapore
+eyebrow: AUS, HK, SG
 title_long: 'Australia, Hong Kong and Singapore: undergraduate and graduate'
 image: /images/uploads/campus/sydney.webp
 image_alt: The Quadrangle, University of Sydney
 who: Students applying to undergraduate programs in Australia, Hong Kong or Singapore, and graduates applying for master's and research degrees, including the one-year master's programs Hong Kong and Singapore are known for.
-system: 'Three systems with one thing in common: they admit mainly on academic results into a specific program. Australia converts ATAR, IB, A-Levels, AP and national results into course entry scores, with February and July intakes. In Hong Kong, students with international qualifications apply directly to each university through non-JUPAS admission, often in rounds. In Singapore, NUS, NTU and SMU review applications by program, and some add interviews, tests or portfolios. At graduate level, one-year taught master''s degrees in Hong Kong and Singapore move fast, with rolling rounds that reward early, well-prepared applications.'
+system: 'All three admit students into a specific program, mainly on academic results. Beyond that, they differ: how students apply, what else counts, when offers arrive and when the year begins. We plan each one on its own terms, then fit them into one calendar.'
+compare_title: At a glance
+compare:
+- label: How to apply
+  values:
+  - Directly to each university, or through a state admissions center
+  - Directly to each university (non-JUPAS)
+  - Directly to each university
+- label: What decides admission
+  values:
+  - Academic results against each course's entry requirements
+  - Academic results, plus personal statements, references and activities at many programs
+  - Academic results by curriculum, plus program-specific requirements
+- label: Interviews and tests
+  values:
+  - Some courses, such as medicine
+  - Many programs
+  - Some programs
+- label: Offers
+  values:
+  - Often conditional on final results
+  - In rounds, often conditional
+  - After applications close, often conditional
+- label: Academic year begins
+  values:
+  - February, with a July intake at many universities
+  - September
+  - August
+- label: Taught master's
+  values:
+  - Usually 1.5 to 2 years
+  - Often 1 year
+  - Often 1 year
+regions_eyebrow: Three systems
+regions_title: How each system works
+regions_intro: 'What students should know about applying to undergraduate programs in each place.'
+regions:
+- id: australia
+  name: Australia
+  facts:
+  - label: How to apply
+    text: Directly to each university, or through a state admissions center such as UAC (New South Wales) or VTAC (Victoria), depending on the university and the student's qualification.
+  - label: What decides admission
+    text: Mainly academic results. Each course publishes entry requirements for IB, A-Levels, AP and national qualifications, plus English requirements. Most courses do not ask for essays.
+  - label: Interviews and tests
+    text: A few competitive courses, such as medicine, add an admissions test, interview or portfolio.
+  - label: Offers
+    text: Often conditional on predicted results, confirmed once final results arrive.
+  dates:
+  - when: Mid-year to December
+    text: Applications for the February intake.
+  - when: From late in the year
+    text: Offers, often conditional on final results.
+  - when: February and July
+    text: Main and mid-year intakes.
+- id: hong-kong
+  name: Hong Kong
+  facts:
+  - label: How to apply
+    text: Students with international qualifications apply directly to each university through non-JUPAS admission. JUPAS is the route for local HKDSE students.
+  - label: What decides admission
+    text: Academic results and predicted grades come first. Many programs also review a personal statement, references and activities.
+  - label: Interviews and tests
+    text: Many programs interview shortlisted applicants, and some add written tests.
+  - label: Offers
+    text: Universities review applications in rounds, so early, complete applications have more places to compete for.
+  dates:
+  - when: Autumn to winter
+    text: Main application window, with early rounds at many universities.
+  - when: Winter to spring
+    text: Interviews and offers, often conditional on final results.
+  - when: September
+    text: The academic year begins.
+- id: singapore
+  name: Singapore
+  facts:
+  - label: How to apply
+    text: Directly to each university, including NUS, NTU and SMU, through separate applications.
+  - label: What decides admission
+    text: Academic results, with requirements set by curriculum. For US-curriculum students, this usually means AP exams, SAT or ACT scores, or both.
+  - label: Interviews and tests
+    text: Some programs add interviews, written tests or portfolios.
+  - label: Good to know
+    text: The Singapore government's Tuition Grant lowers fees for international students in return for a commitment to work in Singapore for three years after graduation. We help families weigh this before they accept.
+  dates:
+  - when: Autumn to early spring
+    text: Application windows, which vary by university and qualification.
+  - when: Early in the year
+    text: Interviews and tests where required.
+  - when: August
+    text: The academic year begins.
 challenges_intro: Each system rewards precise planning around grades, programs and calendars, and families applying to several regions need one plan that holds them together.
 challenges:
 - challenge: Entry scores differ by curriculum and country
@@ -25,20 +115,6 @@ challenges:
 - challenge: One-year master's programs fill early
   title: Fast, focused graduate applications
   text: Program selection, essays and CVs tailored to each program, and interview preparation for one-year master's degrees in Hong Kong and Singapore and coursework or research degrees in Australia, including research proposals and supervisor outreach.
-timeline_title: A typical application year
-timeline:
-- when: 12 months out
-  text: Program shortlist across Australia, Hong Kong and Singapore, checked against entry requirements for the student's curriculum.
-- when: Sep–Jan
-  text: Hong Kong non-JUPAS undergraduate applications, often in rounds; early rounds for one-year master's programs in Hong Kong and Singapore.
-- when: Oct–Feb
-  text: Singapore undergraduate applications for most international qualifications; interviews and assessments where required.
-- when: Aug–Dec
-  text: Australian applications for the February intake.
-- when: Dec–May
-  text: Offers, often conditional on final results; master's offers arrive by round.
-- when: Jul–Aug
-  text: Mid-year intake in Australia; the academic year begins in Hong Kong and Singapore.
 outcomes_text: 'Recent offers earned by WinPlus students include:'
 outcomes:
 - name: The University of Hong Kong (HKU)

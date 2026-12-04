@@ -44,7 +44,7 @@ nav:
       - { label: US High School Admissions, link: admissions/us-high-school.html }
       - { label: UK Admissions, link: admissions/uk.html }
       - { label: Canada Admissions, link: admissions/canada.html }
-      - { label: "Australia, Hong Kong & Singapore", link: admissions/asia-pacific.html }
+      - { label: "AUS, HK, SG Admissions", link: admissions/asia-pacific.html }
   - label: Research & Internships
     link: research.html
     match: research/
@@ -90,7 +90,9 @@ footer_columns:
       - { label: US College, link: admissions/us-college.html }
       - { label: US Graduate School, link: admissions/us-graduate.html }
       - { label: US High School, link: admissions/us-high-school.html }
-      - { label: "UK, Canada & Australia", link: admissions/uk.html }
+      - { label: UK, link: admissions/uk.html }
+      - { label: Canada, link: admissions/canada.html }
+      - { label: "AUS, HK, SG", link: admissions/asia-pacific.html }
   - title: Company
     links:
       - { label: Our Story, link: about.html }

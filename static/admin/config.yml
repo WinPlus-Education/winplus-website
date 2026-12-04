@@ -2361,6 +2361,52 @@ collections:
     label: System
     required: false
     widget: text
+  - name: compare_title
+    label: Comparison table title
+    required: false
+    widget: string
+  - name: compare
+    label: Comparison table rows (one value per region, in region order)
+    required: false
+    widget: list
+    collapsed: true
+    fields:
+    - {name: label, label: Row label, required: false, widget: string}
+    - {name: values, label: Values, required: false, widget: list, field: {name: value, label: Value, widget: string}}
+  - name: regions_eyebrow
+    label: Regions eyebrow
+    required: false
+    widget: string
+  - name: regions_title
+    label: Regions title
+    required: false
+    widget: string
+  - name: regions_intro
+    label: Regions intro
+    required: false
+    widget: text
+  - name: regions
+    label: Regions
+    required: false
+    widget: list
+    collapsed: true
+    fields:
+    - {name: id, label: Anchor id, required: false, widget: string}
+    - {name: name, label: Name, required: false, widget: string}
+    - name: facts
+      label: Facts
+      required: false
+      widget: list
+      fields:
+      - {name: label, label: Label, required: false, widget: string}
+      - {name: text, label: Text, required: false, widget: text}
+    - name: dates
+      label: Key dates
+      required: false
+      widget: list
+      fields:
+      - {name: when, label: When, required: false, widget: string}
+      - {name: text, label: Text, required: false, widget: text}
   - name: challenges_intro
     label: Challenges intro
     required: false
@@ -5588,6 +5634,52 @@ collections:
     label: System
     required: false
     widget: string
+  - name: compare_title
+    label: Comparison table title
+    required: false
+    widget: string
+  - name: compare
+    label: Comparison table rows (one value per region, in region order)
+    required: false
+    widget: list
+    collapsed: true
+    fields:
+    - {name: label, label: Row label, required: false, widget: string}
+    - {name: values, label: Values, required: false, widget: list, field: {name: value, label: Value, widget: string}}
+  - name: regions_eyebrow
+    label: Regions eyebrow
+    required: false
+    widget: string
+  - name: regions_title
+    label: Regions title
+    required: false
+    widget: string
+  - name: regions_intro
+    label: Regions intro
+    required: false
+    widget: text
+  - name: regions
+    label: Regions
+    required: false
+    widget: list
+    collapsed: true
+    fields:
+    - {name: id, label: Anchor id, required: false, widget: string}
+    - {name: name, label: Name, required: false, widget: string}
+    - name: facts
+      label: Facts
+      required: false
+      widget: list
+      fields:
+      - {name: label, label: Label, required: false, widget: string}
+      - {name: text, label: Text, required: false, widget: text}
+    - name: dates
+      label: Key dates
+      required: false
+      widget: list
+      fields:
+      - {name: when, label: When, required: false, widget: string}
+      - {name: text, label: Text, required: false, widget: text}
   - name: challenges_intro
     label: Challenges intro
     required: false

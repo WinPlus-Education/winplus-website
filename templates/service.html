@@ -16,6 +16,17 @@
       <div><p class="eyebrow">{{ _("Who it's for") }}</p><p class="statement">{{ item.who }}</p></div>
       <div><p class="lead">{{ item.system }}</p></div>
     </div>
+    {% if item.compare %}
+    <h3 class="h4 compare-title">{{ item.compare_title }}</h3>
+    <div class="table-wrap reveal">
+      <table class="table compare">
+        <thead><tr><th scope="col"><span class="sr-only">{{ item.compare_title }}</span></th>{% for r in item.regions %}<th scope="col">{{ r.name }}</th>{% endfor %}</tr></thead>
+        <tbody>
+          {% for row in item.compare %}<tr><th scope="row">{{ row.label }}</th>{% for v in row["values"] %}<td>{{ v }}</td>{% endfor %}</tr>{% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% endif %}
   </div>
 </section>
 
@@ -33,6 +44,31 @@
     </div>
   </div>
 </section>
+
+{% if item.regions %}
+<section class="section s-ink">
+  <div class="container">
+    {{ head(item.regions_eyebrow, item.regions_title, item.regions_intro) }}
+    <div class="regions">
+      {% for r in item.regions %}
+      <article class="region reveal" style="--i: {{ loop.index0 }}" id="{{ r.id }}">
+        <h3>{{ r.name }}</h3>
+        <dl>
+          {% for f in r.facts %}<div><dt>{{ f.label }}</dt><dd>{{ f.text }}</dd></div>{% endfor %}
+        </dl>
+        {% if r.dates %}
+        <p class="region-sub">{{ _("Key dates") }}</p>
+        <ul class="region-dates">
+          {% for d in r.dates %}<li><span>{{ d.when }}</span>{{ d.text }}</li>{% endfor %}
+        </ul>
+        {% endif %}
+      </article>
+      {% endfor %}
+    </div>
+    <p class="notice">{{ _("Typical dates; each school and cycle sets its own. We confirm every deadline for each student.") }}</p>
+  </div>
+</section>
+{% endif %}
 
 {% if item.timeline %}
 <section class="section s-ink">

@@ -1255,3 +1255,22 @@ legend { font-size: .8rem; font-weight: 600; letter-spacing: .06em; text-transfo
 .inq-actions { display: flex; gap: .5rem; justify-content: center; flex-wrap: wrap; }
 .inq-modal .wm-panel img { width: 160px; margin-bottom: .6rem; }
 .inq-modal[hidden]:target { display: flex; }
+
+/* ---------- Admissions track: per-region systems ---------- */
+.compare-title { margin: clamp(48px, 6vw, 88px) 0 1rem; }
+.table.compare { min-width: 680px; }
+.table.compare tbody th { text-align: left; font-weight: 600; color: var(--ink); padding: 1.25rem 1rem 1.25rem 0; border-bottom: 1px solid var(--line); vertical-align: top; width: 22%; }
+.table.compare td:first-child { font-family: inherit; font-size: inherit; color: var(--mute); }
+.regions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(28px, 3vw, 56px); }
+.region { border-top: 1px solid var(--brass-2); padding-top: 1.5rem; transition-delay: calc(var(--i, 0) * 120ms); }
+.region h3 { font-size: 1.8rem; margin-bottom: 1.25rem; }
+.region dl { margin: 0; }
+.region dl > div { padding: .9rem 0; border-bottom: 1px solid var(--line-light); }
+.region dt, .region-sub { font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; color: var(--brass-2); margin-bottom: .35rem; }
+.lang-zh .region dt, .lang-zh .region-sub { letter-spacing: .04em; font-size: .8rem; }
+.region dd { margin: 0; color: rgba(255, 255, 255, .78); font-size: .95rem; }
+.region-sub { margin-top: 1.75rem; }
+.region-dates { list-style: none; margin: 0; padding: 0; }
+.region-dates li { padding: .55rem 0; color: rgba(255, 255, 255, .78); font-size: .92rem; }
+.region-dates span { display: block; color: #fff; font-weight: 600; }
+@media (max-width: 960px) { .regions { grid-template-columns: 1fr; } }

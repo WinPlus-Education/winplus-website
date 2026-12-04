@@ -40,7 +40,7 @@ nav:
       - { label: 美高申请, link: admissions/us-high-school.html }
       - { label: 英国留学申请, link: admissions/uk.html }
       - { label: 加拿大留学申请, link: admissions/canada.html }
-      - { label: 澳洲、香港与新加坡申请, link: admissions/asia-pacific.html }
+      - { label: 澳洲、香港、新加坡申请, link: admissions/asia-pacific.html }
   - label: 科研与实习
     link: research.html
     match: research/
@@ -86,7 +86,9 @@ footer_columns:
       - { label: 美国本科, link: admissions/us-college.html }
       - { label: 美国研究生, link: admissions/us-graduate.html }
       - { label: 美国高中, link: admissions/us-high-school.html }
-      - { label: 英国、加拿大、澳洲, link: admissions/uk.html }
+      - { label: 英国, link: admissions/uk.html }
+      - { label: 加拿大, link: admissions/canada.html }
+      - { label: 澳洲、香港、新加坡, link: admissions/asia-pacific.html }
   - title: 关于
     links:
       - { label: 我们的故事, link: about.html }

@@ -97,7 +97,7 @@ A parent or guardian may review the personal information we hold about their chi
 
 ## 8. Photos, Video, Testimonials, and Case Studies
 
-We may photograph or record programs, including online sessions, in accordance with our Online Class Recording and Content Usage Policy and the consents provided at enrollment. We may also photograph or record, and publish accounts of, events and activities that WinPlus organizes or co-hosts, or in which WinPlus students or personnel participate, including conferences and events hosted by third parties. We use a student’s name, image, testimonial, identifiable case study, or individual admissions results in marketing materials only with the prior written consent of the student (if 18 or older) or the student’s parent or guardian. Case studies from which names, images, and other details that could reasonably identify a student have been removed may be published without further consent. To ask us to stop using an image or testimonial, contact us as described in Section 14. We will honor reasonable requests for future use; materials already published or distributed may not be fully retrievable.
+We may photograph or record programs, including online sessions, in accordance with the consents provided at enrollment. We may also photograph or record, and publish accounts of, events and activities that WinPlus organizes or co-hosts, or in which WinPlus students or personnel participate, including conferences and events hosted by third parties. We use a student’s name, image, testimonial, identifiable case study, or individual admissions results in marketing materials only with the prior written consent of the student (if 18 or older) or the student’s parent or guardian. Case studies from which names, images, and other details that could reasonably identify a student have been removed may be published without further consent. To ask us to stop using an image or testimonial, contact us as described in Section 14. We will honor reasonable requests for future use; materials already published or distributed may not be fully retrievable.
 
 ## 9. How Long We Keep Information
 
@@ -108,13 +108,13 @@ We retain personal information only as long as necessary for the purposes descri
 | Inquiries not resulting in enrollment | 12 months after last contact |
 | Program records (session notes, progress information, application materials) | 12 months after completion of services, unless the family requests earlier deletion |
 | Signed agreements, consent forms, and payment and refund records | 6 years after the end of the program, as required for tax purposes and to establish or defend legal claims |
-| Records relating to child-safeguarding incidents | As required by law and our Incident Reporting and Response Policy |
-| Class recordings | As set out in our Online Class Recording and Content Usage Policy (no longer than 90 days) |
+| Records relating to child-safeguarding incidents | As required by law |
+| Class recordings | No longer than 90 days |
 | Newsletter subscriptions | Until you unsubscribe; only your email address is then retained, on a suppression list, to honor the opt-out |
 | Hosting server logs | As set by our hosting provider |
 
 
-Personal information of children is retained only as long as reasonably necessary to provide the relevant program and meet legal obligations, and is never retained indefinitely. At the end of the applicable period, personal information is securely deleted or de-identified in accordance with our Document Retention and Destruction Policy.
+Personal information of children is retained only as long as reasonably necessary to provide the relevant program and meet legal obligations, and is never retained indefinitely. At the end of the applicable period, personal information is securely deleted or de-identified.
 
 ## 10. International Data Transfers
 
@@ -146,7 +146,7 @@ WinPlus is the controller of your personal information. You may lodge a complain
 
 ### 12.3 Mainland China (PRC)
 
-WinPlus processes personal information of individuals in mainland China in accordance with the Personal Information Protection Law. WinPlus obtains your separate consent before (a) processing sensitive personal information, including personal information of children under 14, which requires the separate consent of a parent or guardian; (b) providing personal information to another personal information handler; and (c) processing personal information outside mainland China. We provide the name, contact details, purposes, method of processing, and categories of personal information of each overseas recipient when we request your consent, and on request, and you may exercise your rights against those recipients by contacting WinPlus. In addition to the rights in Section 11, you may request an explanation of our processing rules, and the next of kin of a deceased individual may exercise certain rights over that individual’s personal information.
+WinPlus processes personal information of individuals in mainland China in accordance with the Personal Information Protection Law. WinPlus’ designated representative in mainland China is its Beijing affiliate, 北京欧歌国际教育科技有限公司, which may be contacted at info@winplus.org. WinPlus obtains your separate consent before (a) processing sensitive personal information, including personal information of children under 14, which requires the separate consent of a parent or guardian; (b) providing personal information to another personal information handler; and (c) processing personal information outside mainland China. We provide the name, contact details, purposes, method of processing, and categories of personal information of each overseas recipient when we request your consent, and on request, and you may exercise your rights against those recipients by contacting WinPlus. In addition to the rights in Section 11, you may request an explanation of our processing rules, and the next of kin of a deceased individual may exercise certain rights over that individual’s personal information.
 
 ### 12.4 Hong Kong SAR
 

@@ -115,7 +115,7 @@ offer_tiers:
     logo: /images/uploads/universities/brown.png
     note: ''
   - name: 圣路易斯华盛顿大学
-    logo: ''
+    logo: /images/uploads/universities/washu.png
     note: ''
   - name: 加州大学伯克利分校
     logo: /images/uploads/universities/berkeley.png
@@ -124,7 +124,7 @@ offer_tiers:
     logo: /images/uploads/universities/ucla.png
     note: ''
   - name: 圣母大学
-    logo: ''
+    logo: /images/uploads/universities/notre-dame.png
     note: ''
   - name: 密歇根大学安娜堡分校
     logo: /images/uploads/universities/michigan.png
@@ -133,7 +133,7 @@ offer_tiers:
     logo: /images/uploads/universities/uva.png
     note: ''
   - name: 北卡罗来纳大学教堂山分校
-    logo: ''
+    logo: /images/uploads/universities/unc.png
     note: ''
   - name: 南加州大学
     logo: /images/uploads/universities/usc.png

@@ -115,7 +115,7 @@ offer_tiers:
     logo: /images/uploads/universities/brown.png
     note: ''
   - name: Washington University in St. Louis
-    logo: ''
+    logo: /images/uploads/universities/washu.png
     note: ''
   - name: UC Berkeley
     logo: /images/uploads/universities/berkeley.png
@@ -124,7 +124,7 @@ offer_tiers:
     logo: /images/uploads/universities/ucla.png
     note: ''
   - name: University of Notre Dame
-    logo: ''
+    logo: /images/uploads/universities/notre-dame.png
     note: ''
   - name: University of Michigan
     logo: /images/uploads/universities/michigan.png
@@ -133,7 +133,7 @@ offer_tiers:
     logo: /images/uploads/universities/uva.png
     note: ''
   - name: University of North Carolina at Chapel Hill
-    logo: ''
+    logo: /images/uploads/universities/unc.png
     note: ''
   - name: University of Southern California
     logo: /images/uploads/universities/usc.png

@@ -54,7 +54,15 @@ arc:
 - label: '14:45'
   title: 'Session 4: Teachers and institutions'
   text: Teacher preparation and capacity building, with Swati Thapa (ISDC, Nepal), Dr. Scholar Wayua Kiilu (St. Paul's University, Kenya) and Heidi Rautionmaa (University of Helsinki).
-gallery: []
+gallery:
+- image: /images/uploads/photos/geneva-symposium-cathy-guo.webp
+  caption: WinPlus co-founder Cathy Guo speaking at the symposium
+- image: /images/uploads/photos/geneva-symposium-discussion.webp
+  caption: Discussion around the symposium table
+- image: /images/uploads/photos/geneva-symposium-roundtable.webp
+  caption: The roundtable on AI and educational justice
+- image: /images/uploads/photos/geneva-symposium-speakers.webp
+  caption: Speakers share perspectives from across regions
 testimonials: []
 seo_title: AI as a Bridge to Educational Justice, Geneva Symposium | WinPlus
 meta_description: WinPlus co-founder Cathy Guo moderated and spoke at the Educators Without Borders International symposium on AI and educational justice in Geneva, November 14, 2026.

@@ -54,7 +54,15 @@ arc:
 - label: '14:45'
   title: 第四场：教师与机构
   text: 教师培养与机构能力建设，嘉宾包括 Swati Thapa（尼泊尔 ISDC）、Scholar Wayua Kiilu 博士（肯尼亚圣保罗大学）与 Heidi Rautionmaa（赫尔辛基大学）。
-gallery: []
+gallery:
+- image: /images/uploads/photos/geneva-symposium-cathy-guo.webp
+  caption: WinPlus 联合创始人郭琪在研讨会上发言
+- image: /images/uploads/photos/geneva-symposium-discussion.webp
+  caption: 研讨会现场讨论
+- image: /images/uploads/photos/geneva-symposium-roundtable.webp
+  caption: 人工智能与教育公平圆桌讨论
+- image: /images/uploads/photos/geneva-symposium-speakers.webp
+  caption: 来自不同地区的嘉宾分享观点
 testimonials: []
 seo_title: 人工智能：通往教育公平的桥梁——日内瓦研讨会 | WinPlus 欧歌学院
 meta_description: WinPlus 联合创始人郭琪于 2026 年 11 月 14 日在日内瓦无国界教育者国际组织研讨会上主持并发言，探讨人工智能与教育公平。

@@ -7,8 +7,8 @@ type: 国际会议
 category: conference
 location: 土耳其 安塔利亚
 city: 土耳其 安塔利亚
-image: /images/uploads/photos/cop31-delegation.webp
-image_alt: WinPlus 代表团与导师在安塔利亚 COP31 标识前合影
+image: /images/uploads/photos/cop31-antalya.webp
+image_alt: COP31 安塔利亚会场入口的标识与旗帜
 summary: 由哈佛校友导师带队，WinPlus 代表团在 2026 年联合国气候变化大会的前五天，与世界领袖、创新者和青年行动者同场交流，多名学生分享了自己的气候研究与项目。
 statement: 在世界气候议事桌旁的五天，带着自己的思考出发。
 details: 'COP31（2026 年联合国气候变化大会）于 2026 年 11 月 9 日至 22 日在土耳其安塔利亚举行，汇聚各国元首、谈判代表、科学家与企业领袖，推动《巴黎协定》从承诺走向行动。
@@ -61,6 +61,8 @@ arc:
   title: 气候融资与贸易
   text: 气候融资与碳市场，随后是代表团的总结复盘。
 gallery:
+- image: /images/uploads/photos/cop31-delegation.webp
+  caption: 代表团与导师在 COP31 会场
 - image: /images/uploads/photos/cop31-podium.webp
   caption: 用英文在 COP31 分享自己的气候研究
 - image: /images/uploads/photos/cop31-speech.webp

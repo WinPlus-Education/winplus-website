@@ -7,8 +7,8 @@ type: Global Conference
 category: conference
 location: Antalya, Türkiye
 city: Antalya, Türkiye
-image: /images/uploads/photos/cop31-delegation.webp
-image_alt: The WinPlus delegation with its mentors in front of the COP31 sign in Antalya
+image: /images/uploads/photos/cop31-antalya.webp
+image_alt: COP31 sign and flags at the conference venue entrance in Antalya
 summary: A WinPlus delegation led by Harvard-alumni mentors spent the first five days of the 2026 UN Climate Change Conference in Antalya, among world leaders, innovators and young changemakers, and several students presented their own climate research and projects.
 statement: Five days at the world's climate table, with ideas of their own to bring.
 details: 'COP31, the 2026 UN Climate Change Conference, met in Antalya, Türkiye, from November 9 to 22, 2026, bringing heads of state, negotiators, scientists and business leaders together to turn the Paris Agreement into action.
@@ -61,6 +61,8 @@ arc:
   title: Finance & Trade
   text: Climate finance and carbon markets, followed by the delegation's closing debrief.
 gallery:
+- image: /images/uploads/photos/cop31-delegation.webp
+  caption: The delegation and mentors at the COP31 venue
 - image: /images/uploads/photos/cop31-podium.webp
   caption: Presenting climate research in English at COP31
 - image: /images/uploads/photos/cop31-speech.webp

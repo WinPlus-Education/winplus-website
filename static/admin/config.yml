@@ -1875,6 +1875,11 @@ collections:
         required: false
         widget: boolean
         default: true
+      - name: results_only
+        label: Show on Results page only (hide on home and Admissions pages)
+        required: false
+        widget: boolean
+        default: false
       - name: schools
         label: Schools
         required: false
@@ -5148,6 +5153,11 @@ collections:
         required: false
         widget: boolean
         default: true
+      - name: results_only
+        label: Show on Results page only (hide on home and Admissions pages)
+        required: false
+        widget: boolean
+        default: false
       - name: schools
         label: Schools
         required: false

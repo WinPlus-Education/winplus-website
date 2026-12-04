@@ -219,6 +219,7 @@ offer_tiers:
     logo: /images/uploads/universities/lse.png
     note: ''
 - label: 澳洲、香港与新加坡
+  results_only: true
   schools:
   - name: 香港大学
     logo: /images/uploads/universities/hku.png

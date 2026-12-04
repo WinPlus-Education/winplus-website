@@ -35,7 +35,7 @@
 <section class="section s-ivory">
   <div class="container">
     <div class="head-row">{{ head(page.results_eyebrow, page.results_title) }}{{ arrow(page.results_link_text, "results.html") }}</div>
-    {% for t in results_data.offer_tiers %}
+    {% for t in results_data.offer_tiers if not t.results_only %}
     <div class="wall-tier">
       <h3>{{ t.label }}</h3>
       {{ school_cards(t.schools) }}

@@ -219,6 +219,7 @@ offer_tiers:
     logo: /images/uploads/universities/lse.png
     note: ''
 - label: Australia, Hong Kong & Singapore
+  results_only: true
   schools:
   - name: The University of Hong Kong (HKU)
     logo: /images/uploads/universities/hku.png

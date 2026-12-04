@@ -49,7 +49,8 @@
 <section class="section s-ink">
   <div class="container">
     {{ head(item.regions_eyebrow, item.regions_title, item.regions_intro) }}
-    <div class="regions">
+    {% set nf = item.regions | map(attribute="facts") | map("length") | max %}{% set nd = item.regions | map(attribute="dates") | map("length") | max %}
+    <div class="regions" style="--rows: {{ nf + nd + 2 }}">
       {% for r in item.regions %}
       <article class="region reveal" style="--i: {{ loop.index0 }}" id="{{ r.id }}">
         <h3>{{ r.name }}</h3>

@@ -19,16 +19,6 @@ details: 'COP28（2023 年联合国气候变化大会）于 2023 年 11 月 30 �
 
 
   十余天里，他们在蓝区边会发言，向来自各大洲的代表展示研究，并在迪拜、阿布扎比和沙迦与大学教授、议员和企业领袖深入交流。'
-facts:
-- number: '5'
-  label: 名学生代表，每人带着原创研究
-- number: '2'
-  label: 天在中国馆前展示研究
-- number: 约 8.5 万
-  label: 参会人数，史上规模最大的 COP
-- number: CCTV-2
-  label: 央视财经频道报道
-facts_source: 参会人数来自 UNFCCC 最终统计，据 Carbon Brief 报道。
 highlights_title: 项目内容
 highlights:
 - title: 中国角发言

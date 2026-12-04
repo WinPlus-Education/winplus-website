@@ -14,8 +14,6 @@ statement_text: Most students read about global challenges. Our students learn t
 facts:
 - number: '15'
   label: International conference participations
-- number: '[X]'
-  label: '[Placeholder: add a headline figure]'
 - number: 100+
   label: Sessions and forums at COP28 alone
 - number: '12+'
@@ -38,12 +36,20 @@ outcomes:
 testimonials_title: ''
 testimonials: []
 faq:
+- q: Who can apply, and is everyone accepted?
+  a: Students aged 12 to 18 with a genuine interest in a global issue are welcome to apply. Selection is competitive and places at each conference are limited, so not every applicant can be offered a place. We review each application for readiness, maturity and commitment.
 - q: Will my child definitely speak at a conference?
-  a: 'No. Speaking opportunities depend on each conference''s format and rules. We prepare every student to contribute: attending sessions, engaging with delegates, presenting research where possible and completing a written project.'
+  a: 'Not necessarily. Speaking opportunities are limited and highly selective. Students who would like to speak can apply, and we select speakers on capability, preparation and merit, within each conference''s own format and rules. Every participant is prepared to contribute fully: attending sessions, engaging with delegates, presenting research where possible and completing a written project.'
 - q: Is this a Model UN program?
   a: No. Model UN simulates international diplomacy. In this program students attend real international conferences and engage with real delegates and experts.
 - q: How are students prepared?
   a: Through pre-conference training on how international institutions work and on the chosen topic, policy research and writing, and presentation coaching from WinPlus mentors.
+- q: What does the program fee include?
+  a: The fee always includes the conference event pass. Whether accommodation, local transport and meals are included depends on the conference, and we confirm the details with each family before enrollment. International flights, visa fees, travel insurance and personal expenses are not included.
+- q: Who arranges travel and visas?
+  a: Families book their own flights and handle their own visa applications. If a visa is needed, WinPlus is happy to provide a letter of invitation to support the application.
+- q: How are students supervised during the conference?
+  a: Dedicated WinPlus mentors and coaches stay with the students for the full duration of the program and supervise them on site.
 - q: Does WinPlus have a special relationship with the United Nations?
   a: No. WinPlus is an independent education company. Students participate in conferences under each conference's own registration and participation rules.
 category: conference

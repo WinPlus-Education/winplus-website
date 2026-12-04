@@ -1029,6 +1029,8 @@ legend { font-size: .8rem; font-weight: 600; letter-spacing: .06em; text-transfo
 .wm-panel .eyebrow::before, .wm-panel .eyebrow::after { display: none; }
 .ev-facts .stats dd { white-space: nowrap; }
 @media (max-width: 600px) { .ev-facts .stats dd { font-size: clamp(2rem, 9vw, 2.6rem); } }
+.ev-facts .stats { border-top: 0; }
+.ev-facts .stats > div { padding-top: 0; }
 .wm-panel .eyebrow { justify-content: center; }
 
 /* Event hero: photo sits to the right so its centre stays visible; gradient only on the left */

@@ -1,6 +1,6 @@
 ---
 title: "From Ordinary to Outstanding: A Six-Month Turnaround"
-seo_title: "A Six-Month College Application Turnaround: 12 US Offers and an $80K Scholarship"
+seo_title: "Six-Month College Application Turnaround: 12 US Offers"
 date: 2025-06-10
 category: "Admissions Strategy"
 summary: "One student decided to apply to US universities at the end of May in 11th grade, with a 3.5 GPA and no TOEFL or SAT scores ready. Six months of focused planning later: 12 US offers and an $80,000 scholarship. Here is how we did it."

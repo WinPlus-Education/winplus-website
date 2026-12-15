@@ -1,6 +1,6 @@
 ---
 title: "Inside UN Headquarters: WinPlus Students at the Permanent Forum on Indigenous Issues"
-seo_title: "High School Students at the UN Permanent Forum on Indigenous Issues (UNPFII 2026)"
+seo_title: "High School Students at the UN Forum UNPFII 2026"
 date: 2026-05-08
 category: "Global Exposure"
 summary: "WinPlus students and teachers joined the 25th session of the UN Permanent Forum on Indigenous Issues in New York, attending side events on climate, human rights and AI, and reflecting on what it means to truly listen."

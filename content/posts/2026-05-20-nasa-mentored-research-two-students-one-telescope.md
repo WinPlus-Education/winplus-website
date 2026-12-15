@@ -1,6 +1,6 @@
 ---
 title: "Two Students, One Telescope: How a NASA Scientist's Custom Research Internship Changed Their Admissions"
-seo_title: "NASA Scientist-Led Research Internship for High School Students: Cambridge, Berkeley & Michigan Admits"
+seo_title: "NASA-Mentored Research Internship for High Schoolers"
 date: 2026-05-20
 category: "Research & Internships"
 summary: "One student had just been rejected by a well-known research program; the other had almost no research resources at her public school. Eight weeks designing a deep-space telescope with a NASA scientist led to offers from Cambridge, Imperial, UC Berkeley, Michigan and UCLA."

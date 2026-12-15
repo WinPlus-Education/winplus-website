@@ -1,6 +1,6 @@
 ---
 title: "From a High School Classroom to the UN Floor: How a 17-Year-Old Earned His Two Minutes"
-seo_title: "17-Year-Old WinPlus Student Speaks at the UN CRPD Conference (COSP19)"
+seo_title: "17-Year-Old Student Speaks at the UN (COSP19)"
 date: 2026-06-16
 category: "Student Stories"
 summary: "At the 19th Conference of States Parties to the CRPD at UN Headquarters, a 17-year-old WinPlus student moved from 153rd in the speakers' queue to the microphone. What he learned about disability, dignity and youth responsibility along the way."

@@ -36,7 +36,7 @@ We may receive personal information from schools and partners that refer student
 
 ### 2.4 Sensitive Information
 
-We do not request sensitive personal information through the Website, such as government identification numbers, health information, or financial account numbers, and ask that you not submit it. Personal information of children under 14 is treated as sensitive personal information under certain laws, including the PRC Personal Information Protection Law, and is processed only as described in Section 7.
+We do not request sensitive personal information through the Website, such as government identification numbers, health information, or financial account numbers, and we ask that you do not submit it. Personal information of children under 14 is treated as sensitive personal information under certain laws, including the PRC Personal Information Protection Law, and is processed only as described in Section 7.
 
 ## 3. How We Use Information
 

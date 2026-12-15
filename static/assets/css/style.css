@@ -1273,3 +1273,11 @@ legend { font-size: .8rem; font-weight: 600; letter-spacing: .06em; text-transfo
 
 /* Body font: keep text like (c) as typed (no automatic © ligature); headings keep their ligatures */
 h1, h2, h3, .num, .statement, .stats dd, .case-outcome, .marquee-track .wordmark { font-variant-ligatures: normal; }
+
+/* Featured card on phones/tablets: same text size and layout as the other cards (desktop keeps the large layout) */
+@media (max-width: 900px) {
+  .ev-feature .ev-card .card-body, #post-grid .ev-feature .ev-card .card-body { padding: 1.6rem 1.75rem 1.4rem; justify-content: flex-start; }
+  .ev-feature .ev-card h3, #post-grid .ev-feature .ev-card h3 { font-size: clamp(1.45rem, 1.2rem + .6vw, 1.8rem); -webkit-line-clamp: 2; margin: 0 0 .65rem; }
+  .ev-feature .ev-sum, .ev-feature .ev-card .ev-sum { font-size: .92rem; -webkit-line-clamp: 2; margin: 0 0 1.4rem; }
+  .ev-feature .ev-foot { margin-top: auto; }
+}

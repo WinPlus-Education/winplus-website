@@ -7,6 +7,28 @@
   PYTHON_VERSION = "3.11"
 
 # Old page addresses → new ones (keeps old links and Google results working). Chinese pages (/zh/...) follow the same pattern.
+# Old Wix site (www.winplus.org before migration) → new pages
+[[redirects]]
+  from = "/about-us"
+  to = "/about.html"
+  status = 301
+
+[[redirects]]
+  from = "/contact-us"
+  to = "/contact.html"
+  status = 301
+
+# Old job listings (Join Us and /post/...) → contact page; the new site has no careers page
+[[redirects]]
+  from = "/join-us"
+  to = "/contact.html"
+  status = 301
+
+[[redirects]]
+  from = "/post/*"
+  to = "/contact.html"
+  status = 301
+
 [[redirects]]
   from = "/about"
   to = "/about.html"
